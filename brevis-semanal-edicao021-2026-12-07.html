@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Brevis Semanal nº 021 — 07/12/2026</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{--azul-escuro:#0f0e0c;--azul-meio:#2E1811;--azul-claro:#1a4c8c;--dourado:#c8371a;--dourado-claro:#E8C6BC;--branco:#f7f4ee;--cinza-claro:#F0E9D8;--texto:#3A3A3A;--sub:#777;--alerta:#A8230E;--alerta-claro:#FDF0EE;--verde:#1A5E3A;--verde-claro:#EAF5EE;--ambar:#B45309;--ambar-claro:#FFF3E0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#2E1811;font-family:'DM Sans',sans-serif;color:var(--texto);-webkit-font-smoothing:antialiased}
+.wrap{max-width:880px;margin:0 auto;background:var(--branco);min-height:100vh;box-shadow:0 0 80px rgba(0,0,0,.5)}
+.mono{font-family:'DM Mono',monospace}
+/* topo compacto */
+.top{background:repeating-linear-gradient(135deg,rgba(247,244,238,.022) 0,rgba(247,244,238,.022) 1px,transparent 1px,transparent 9px),radial-gradient(circle at 85% 0%,#3a2118 0%,transparent 55%),#14100d;padding:26px 32px 22px;color:var(--branco);position:relative;overflow:hidden}
+.top:after{content:'';position:absolute;right:-50px;top:-50px;width:200px;height:200px;border:1px solid rgba(200,55,26,.2);border-radius:50%}
+.eyebrow{font:500 9px 'DM Mono',monospace;letter-spacing:3px;text-transform:uppercase;color:var(--dourado);opacity:.85}
+.top h1{font:900 32px 'Playfair Display',serif;letter-spacing:-.6px;margin:8px 0 4px}
+.top h1 span{color:var(--dourado)}
+.meta{display:flex;gap:22px;flex-wrap:wrap;font-size:12px;color:rgba(250,250,248,.7);margin-top:10px}
+.meta b{color:var(--dourado-claro);font:500 9px 'DM Mono',monospace;letter-spacing:1.5px;text-transform:uppercase;display:block;opacity:.8}
+/* nav fixa */
+.nav{position:sticky;top:0;z-index:20;background:var(--azul-meio);display:flex;gap:2px;padding:8px 20px;overflow-x:auto;border-bottom:2px solid var(--dourado)}
+.nav a{font:500 10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase;color:rgba(232,198,188,.75);text-decoration:none;padding:7px 12px;border-radius:4px;white-space:nowrap}
+.nav a:hover,.nav a.on{background:rgba(200,55,26,.18);color:var(--dourado-claro)}
+section{padding:28px 32px;scroll-margin-top:50px}
+h2.sec{font:700 11px 'DM Mono',monospace;letter-spacing:2.5px;text-transform:uppercase;color:var(--azul-claro);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+h2.sec:after{content:'';flex:1;height:1px;background:linear-gradient(to right,var(--dourado),transparent);opacity:.4}
+/* 30 segundos */
+.quick{background:repeating-linear-gradient(135deg,rgba(247,244,238,.022) 0,rgba(247,244,238,.022) 1px,transparent 1px,transparent 9px),radial-gradient(circle at 100% 0%,#3a2118 0%,transparent 60%),#1a1411;color:var(--branco);border-top:3px solid var(--dourado);border-radius:10px;padding:6px 0;margin:22px 32px 0}
+.quick h3{font:500 10px 'DM Mono',monospace;letter-spacing:2.5px;text-transform:uppercase;color:var(--dourado);padding:14px 20px 8px}
+.q{display:flex;gap:12px;align-items:flex-start;padding:11px 20px;border-top:1px solid rgba(247,244,238,.09);text-decoration:none;color:inherit;cursor:pointer}
+.q:hover{background:rgba(247,244,238,.06)}
+.q .n{font:500 11px 'DM Mono',monospace;color:var(--dourado);width:20px;padding-top:2px}
+.q .t{flex:1;font-size:14px;line-height:1.4}
+.q .t small{display:block;color:rgba(247,244,238,.55);font-size:11.5px;margin-top:2px}
+.tag{font:500 9px 'DM Mono',monospace;letter-spacing:1px;text-transform:uppercase;padding:3px 8px;border-radius:12px;white-space:nowrap}
+.t-stf{background:#F5E8C0;color:#8B5E00}.t-tst{background:#FBEAE5;color:#a02a12}.t-pgfn{background:#E8F5EE;color:#1a6b42}.t-trib{background:#E8F5EE;color:#1a6b42}.t-inss{background:#FDE0DA;color:#A8230E}.t-tnu{background:#DCE8F7;color:#2B5797}.t-cjf{background:#D9E2F7;color:#1A3A8B}.t-cn{background:#D9E6F3;color:#1A3A6B}.t-stj{background:#E8DBF0;color:#5A2E7A}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:6px}
+.d-alto{background:#1A5E3A}.d-medio{background:#c8a14a}
+/* em alta */
+.hot{margin:18px 32px 0;border:1px solid var(--dourado);border-left:5px solid var(--dourado);background:linear-gradient(135deg,#FBEAE5,#fff);border-radius:8px;padding:18px 20px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center}
+.hot .k{font:500 9px 'DM Mono',monospace;letter-spacing:2.5px;text-transform:uppercase;color:var(--ambar)}
+.hot h3{font:700 19px 'Playfair Display',serif;color:var(--azul-escuro);line-height:1.25;margin:6px 0}
+.hot p{font-size:13px;line-height:1.6}
+.hot .nums{display:flex;flex-direction:column;gap:6px;text-align:center}
+.hot .nums div{background:var(--azul-escuro);color:var(--dourado-claro);border-radius:8px;padding:8px 14px;font:700 20px 'Playfair Display',serif}
+.hot .nums small{display:block;font:400 8.5px 'DM Mono',monospace;letter-spacing:1px;color:rgba(250,250,248,.6);text-transform:uppercase}
+@media(max-width:640px){.hot{grid-template-columns:1fr}.hot .nums{flex-direction:row;justify-content:center}}
+/* filtros */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip{border:1px solid #D8D2C2;background:#fff;border-radius:20px;padding:6px 14px;font:500 11px 'DM Sans',sans-serif;cursor:pointer;color:var(--texto)}
+.chip.on{background:var(--azul-meio);color:var(--dourado-claro);border-color:var(--azul-meio)}
+/* cards */
+.card{border:1px solid #DDD5C3;border-radius:12px;margin-bottom:34px;background:#fff;overflow:hidden;border-left:6px solid var(--azul-claro);box-shadow:0 8px 22px rgba(46,24,17,.12)}
+.card.stf{border-left-color:#c8a14a}.card.tst{border-left-color:#c8371a}.card.pgfn{border-left-color:#1a6b42}.card.inss{border-left-color:#D9634A}.card.cjf{border-left-color:#4D6FC9}.card.tnu{border-left-color:#6C97C9}.card.stj{border-left-color:#8B5EA8}.card.cn{border-left-color:#6C97C9}
+.card.hide{display:none}
+.ch{padding:16px 18px 12px;background:#FBF8F1;border-bottom:1px solid #EFE7D6}
+.ch .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px;font:500 9px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase;color:var(--sub)}
+.ch h3{font:700 17px 'Playfair Display',serif;color:var(--azul-escuro);line-height:1.3}
+.fato{padding:14px 18px 4px;font-size:13.5px;line-height:1.6}
+.acao{margin:10px 18px;background:var(--verde-claro);border-left:3px solid var(--verde);border-radius:6px;padding:10px 14px;font-size:13px;line-height:1.55}
+.acao b{display:block;font:500 9px 'DM Mono',monospace;letter-spacing:2px;text-transform:uppercase;color:var(--verde);margin-bottom:3px}
+.acao.warn{background:var(--ambar-claro);border-color:var(--ambar)}.acao.warn b{color:var(--ambar)}
+.more{display:none;padding:2px 18px 14px;font-size:13px;line-height:1.7;color:#4a4a4a}
+.more p{margin-bottom:10px}
+.card.open .more{display:block}
+.cf{display:flex;justify-content:space-between;align-items:center;padding:10px 18px;border-top:1px solid #EFEBE0;background:#FBFAF6;gap:10px;flex-wrap:wrap}
+.pill{font:500 9px 'DM Mono',monospace;letter-spacing:1px;text-transform:uppercase;padding:3px 10px;border-radius:12px}
+.p-ok{background:var(--verde-claro);color:var(--verde)}.p-wait{background:var(--ambar-claro);color:var(--ambar)}
+.btn{border:0;background:none;color:var(--azul-claro);font:600 12px 'DM Sans',sans-serif;cursor:pointer;padding:4px 0}
+.btn:hover{color:var(--azul-escuro)}
+.fonte{font-size:11px;color:var(--sub)}
+.fonte a{color:var(--azul-claro)}
+/* radar */
+.radar{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:640px){.radar{grid-template-columns:1fr}}
+.rd{border:1px solid #E4DFD2;border-radius:10px;padding:14px 16px;background:#fff;font-size:12.5px;line-height:1.55}
+.rd .tag{margin-bottom:8px;display:inline-block}
+.rd h4{font:700 14px 'Playfair Display',serif;color:var(--azul-escuro);line-height:1.3;margin-bottom:6px}
+.rd.full{grid-column:1/-1}
+/* painel de acao */
+.tabs{display:flex;gap:4px;border-bottom:2px solid #E4DFD2;margin-bottom:16px;overflow-x:auto}
+.tab{background:none;border:0;padding:11px 16px;font:600 12.5px 'DM Sans',sans-serif;color:var(--sub);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap}
+.tab.on{color:var(--azul-escuro);border-bottom-color:var(--dourado)}
+.panel{display:none}.panel.on{display:block}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid #E4DFD2;border-radius:8px;margin-bottom:8px;background:#fff;font-size:13px;line-height:1.55}
+.chk input{margin-top:4px;accent-color:var(--azul-meio);width:16px;height:16px;flex-shrink:0}
+.chk.done{opacity:.5;text-decoration:line-through}
+.chk .ref{font:500 9px 'DM Mono',monospace;color:var(--azul-claro);text-decoration:none;white-space:nowrap;margin-left:auto;padding-left:8px}
+.prog{font:500 11px 'DM Mono',monospace;color:var(--sub);margin-bottom:10px}
+.src{display:flex;gap:10px;font-size:12.5px;line-height:1.5;padding:9px 0;border-bottom:1px solid #EFEBE0}
+.src b{font:500 10px 'DM Mono',monospace;color:var(--dourado);min-width:22px}
+.src a{color:var(--azul-claro);text-decoration:none;font-weight:500}
+.curio{background:var(--azul-escuro);color:var(--branco);border-radius:10px;padding:20px 22px;font-size:13.5px;line-height:1.7}
+.curio .k{font:500 9px 'DM Mono',monospace;letter-spacing:2.5px;text-transform:uppercase;color:var(--dourado);margin-bottom:8px}
+footer{background:var(--azul-escuro);color:rgba(250,250,248,.5);text-align:center;padding:24px;font-size:11px;line-height:1.7}
+footer b{display:block;font:900 18px 'Playfair Display',serif;color:var(--branco);margin-bottom:4px}
+.proto{background:#2E1811;color:#E8C6BC;font:500 10px 'DM Mono',monospace;letter-spacing:1.5px;text-align:left;padding:10px 32px}
+
+.t-mte{background:#E3F0E8;color:#1a5e3a}.t-leg{background:#E8F5EE;color:#1a6b42}.t-pen{background:#E6E3F5;color:#3b2f8a}.t-ag{background:#F0E9D8;color:#6b4f12}
+.card.mte{border-left-color:#1a6b42}.card.leg{border-left-color:#1a6b42}.card.pen{border-left-color:#5b4fc9}
+</style></head>
+<body>
+<div class="wrap">
+<div class="proto"><a href="index.html" style="color:inherit;text-decoration:none">← VOLTAR PARA O ARQUIVO DE EDIÇÕES</a></div>
+<div class="top">
+  <div class="eyebrow">Brevis · Vertical Jurídica Geral · Curadoria Jean Barbosa</div>
+  <h1>Brevis <span>Semanal</span></h1>
+  <div class="meta"><div><b>Data</b>7 de dezembro de 2026</div><div><b>Edição</b>021</div><div><b>Período</b>24/11 a 07/12</div><div><b>Leitura</b>2 min (resumo) · 9 min (completa)</div></div>
+</div>
+<nav class="nav" id="nav">
+  <a href="#resumo" class="on">Resumo</a><a href="#movs">Movimentos</a><a href="#radar">Radar</a><a href="#acao">Painel de ação</a><a href="#curio">Curiosidade</a>
+</nav>
+
+<div class="quick" id="resumo">
+  <h3>Em 30 segundos — toque para ir ao detalhe</h3>
+  <a class="q" href="#m1"><span class="n">01</span><span class="t"><span class="dot d-alto"></span>STF forma maioria pela constitucionalidade da Lei da Dosimetria; julgamento virtual segue até 15/12<small>ADIs 7.966 a 7.969 · relator Moraes · 6 votos até 6/12 · sem proclamação</small></span><span class="tag t-stf">STF</span></a>
+  <a class="q" href="#m2"><span class="n">02</span><span class="t"><span class="dot d-alto"></span>STF valida o valor de cada pedido na inicial trabalhista e admite estimativa justificada<small>ADI 6.002 · 25/11 · vale só para ações após a ata do julgamento</small></span><span class="tag t-stf">STF</span></a>
+  <a class="q" href="#m3"><span class="n">03</span><span class="t"><span class="dot d-alto"></span>6x1: Portarias MTE 2.041 e 2.141 detalham a transição que começa em 16/12; Dino pede informações<small>DOU 23/11 e 3/12 · divisor 200/210 · ADIs 8.041, 8.042, 8.051 e 8.052</small></span><span class="tag t-mte">MTE</span></a>
+  <a class="q" href="#m4"><span class="n">04</span><span class="t"><span class="dot d-alto"></span>LC 239/2026: lucro presumido acima de R$ 5 milhões passa a ter presunção 20% maior<small>Efeitos em 1/1/2027 e, para parte dos tributos, 1/3/2027 (contagem nossa)</small></span><span class="tag t-trib">Tributário</span></a>
+  <a class="q" href="#m5"><span class="n">05</span><span class="t"><span class="dot d-alto"></span>EC 142/2026, promulgada em 3/12, reescreve a segurança pública; regime penal especial depende de lei<small>Art. 5º, XLVI-A · novo art. 49, V-A · polícias municipais</small></span><span class="tag t-cn">Congresso</span></a>
+  <a class="q" href="#m6"><span class="n">06</span><span class="t"><span class="dot d-medio"></span>TST fixa tese: empresa só custeia benefício assistencial via sindicato com salvaguardas<small>Tema 112 · Pleno · 25/11 · por maioria · acórdão não localizado</small></span><span class="tag t-tst">TST</span></a>
+  <a class="q" href="#radar"><span class="n">+</span><span class="t"><span class="dot d-medio"></span>No Radar: piso do magistério, Tema 929 (dobra no CDC), milhas na herança, CBS na CAE (8/12), pauta do STF<small>Itens de acompanhamento e julgados anteriores ao período</small></span><span class="tag t-stj">Radar</span></a>
+</div>
+
+<section id="movs">
+  <h2 class="sec">Movimentos verificados</h2>
+  <div class="chips" id="chips">
+    <button class="chip on" data-f="all">Todos</button><button class="chip" data-f="alto">Impacto alto</button><button class="chip" data-f="stf">STF</button><button class="chip" data-f="trab">Trabalhista</button><button class="chip" data-f="trib">Tributário</button><button class="chip" data-f="penal">Penal e constitucional</button>
+  </div>
+
+  <article class="card stf" id="m1" data-tags="all alto stf penal">
+    <div class="ch"><div class="row"><span class="tag t-stf">STF · ADIs 7.966 a 7.969</span><span><span class="dot d-alto"></span>Impacto alto</span><span>Movimento 01</span></div><h3>Lei da Dosimetria: STF forma maioria pela constitucionalidade no Plenário Virtual; julgamento só termina em 15/12</h3></div>
+    <div class="fato">Sessão virtual iniciada em 4/12 e com fim em 15/12, às 23h59 (o prazo só passa a contar em 9/12, por causa do ponto facultativo de 7/12 e do feriado de 8/12, segundo a nota do STF). O relator, Alexandre de Moraes, julgou improcedentes as ações contra a Lei 15.402/2026. Com o voto de Flávio Dino, em 6/12, a Agência Brasil registrou maioria: seis votos pela constitucionalidade (Moraes, Toffoli, Gilmar, Zanin, Nunes Marques e Dino, contagem pelos nomes citados). Faltam Cármen Lúcia, Fux, Mendonça e Fachin.</div>
+    <div class="acao warn"><b>⚠ O que fazer na carteira</b>Em execuções penais de condenados por crimes contra o Estado Democrático de Direito, avalie caso a caso o pedido de aplicação da lei, mas não prometa redução ao cliente: nas execuções do 8 de janeiro a aplicação foi suspensa por decisão de 9/5 (nota do STF), e o julgamento ainda pode mudar (vista, destaque, alteração de voto); o resultado não foi proclamado nem tem acórdão.</div>
+    <div class="more"><p>A lei, promulgada em maio de 2026 depois de o Congresso derrubar o veto integral, alterou o Código Penal e a Lei de Execução Penal quanto a cálculo de pena, progressão de regime e remição para crimes contra o Estado Democrático de Direito. Segundo a Agência Brasil, impede a soma de penas de golpe de Estado e abolição violenta do Estado Democrático de Direito praticados no mesmo contexto e prevê redução de um terço a dois terços para delitos em “contexto de multidão”, desde que o condenado não tenha liderado nem financiado os atos.</p><p>Dino acompanhou o relator com ressalvas: a redução do “contexto de multidão” não pode ser automática nem em bloco e cabe ao juízo da execução avaliar cada caso; apontou falhas técnicas na progressão de regime e na dosimetria do concurso de crimes, pediu que o Congresso revise a lei e escreveu que ela não veicula anistia (Agência Brasil).</p><p>Suspensão anterior: em 9/5, segundo a nota oficial do STF, Moraes suspendeu a aplicação da lei às execuções penais de condenados pelos atos de 8 de janeiro de 2023, ao despachar pedidos das defesas (decisões assinadas nas EPs 41, 134, 100, 102, 43, 52, 61 e 72), até o julgamento do mérito das ADIs. Não confirmamos se a suspensão continua valendo depois dos votos de dezembro.</p><p>Partes: a Agência Brasil cita as ações da ABI, da federação PSOL-Rede, do PDT e da federação PT-PV-PCdoB. O placar de seis votos é contagem pelos nomes das matérias, não número informado pela nota oficial.</p></div>
+    <div class="cf"><span class="pill p-wait">⚠ Em andamento — maioria formada, sem proclamação</span><button class="btn" data-more>Entenda os detalhes ▾</button><span class="fonte"><a href="https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-do-plenario-virtual-desta-semana-11/">Notícias STF · pauta virtual</a> · <a href="https://noticias.stf.jus.br/postsnoticias/relator-suspende-aplicacao-da-lei-da-dosimetria-a-execucoes-penais-no-stf/">Notícias STF · suspensão de 9/5</a> · <a href="https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-favor-da-lei-da-dosimetria">Agência Brasil</a></span></div>
+  </article>
+
+  <article class="card stf" id="m2" data-tags="all alto stf trab">
+    <div class="ch"><div class="row"><span class="tag t-stf">STF · ADI 6.002</span><span><span class="dot d-alto"></span>Impacto alto</span><span>Movimento 02</span></div><h3>Reforma trabalhista: STF valida a indicação de valor em cada pedido da inicial, mas admite estimativa justificada e proíbe extinção automática</h3></div>
+    <div class="fato">Plenário, sessão de 25/11/2026 (nota do STF no mesmo dia), ADI 6.002 da OAB contra o art. 840, §§ 1º e 3º, da CLT. Relator: Cristiano Zanin. Acompanharam Cármen Lúcia, Mendonça, Nunes Marques, Moraes, Toffoli e Gilmar; Dino e Fachin ficaram parcialmente vencidos (7 a 2 pela nossa contagem dos nove nomes citados, sem Fux; a nota não traz o placar, e “parcialmente vencidos” não é o mesmo que contra). A decisão só vale para ações ajuizadas após a publicação da ata do julgamento.</div>
+    <div class="acao"><b>↗ O que fazer na carteira</b>Nas reclamações novas, indique o valor de cada pedido; se faltarem elementos, justifique a estimativa com dados concretos, porque aí a condenação não fica limitada ao valor estimado. Se o juiz quiser extinguir por falta de valores, peça o prazo para emendar. Confirme a data da ata antes de tratar uma ação como “nova” (não a localizamos).</div>
+    <div class="more"><p>Pela nota do STF: a exigência de pedido certo, determinado e com valor é constitucional; o valor indicado para cada pedido limita a condenação, salvo quando houver estimativa justificada por elementos concretos; é inconstitucional a extinção automática do processo (§ 3º) quando a inicial não traz os valores, e o trabalhador deve poder corrigir a petição.</p><p>Dino e Fachin entenderam que os valores da inicial devem ser tratados como estimativa, sem limitar o que for apurado na liquidação ou na execução.</p><p>Acórdão e tese formal não foram localizados. Embargos de declaração só cabem depois da publicação do acórdão.</p></div>
+    <div class="cf"><span class="pill p-ok">✔ Julgamento concluído — acórdão e ata a publicar</span><button class="btn" data-more>Entenda os detalhes ▾</button><span class="fonte"><a href="https://noticias.stf.jus.br/postsnoticias/stf-valida-exigencia-de-indicacao-de-valor-em-acoes-trabalhistas/">Notícias STF · ADI 6.002</a></span></div>
+  </article>
+
+  <article class="card mte" id="m3" data-tags="all alto trab">
+    <div class="ch"><div class="row"><span class="tag t-mte">MTE · STF · fim da 6x1</span><span><span class="dot d-alto"></span>Impacto alto</span><span>Movimento 03</span></div><h3>Fim da 6x1: Portarias MTE 2.041 e 2.141 regulam a transição de 16/12, e Dino reúne quatro ADIs para julgamento conjunto</h3></div>
+    <div class="fato">A Portaria MTE 2.041, de 19/11 (DOU de 23/11, edição 219-A, extra), fixa divisor 200 para 40h e 210 para 42h, regras de domingos, 12x36 e controle de jornada. A Portaria 2.141, de 3/12 (DOU 3/12, edição 227-C), trata dos regimes especiais, de quem fica fora da base por mais de sete dias e da NR-17. No STF, Dino requisitou informações em cinco dias sobre o Decreto 13.173 e a Portaria 2.041 (ADI 8.051, da CNI) e mandou julgar em conjunto com as ADIs 8.041, 8.042 e 8.052.</div>
+    <div class="acao"><b>↗ O que fazer na carteira</b>Até 16/12, mapeie escalas (domingos e feriados, 12x36), banco de horas, o divisor usado em hora extra e adicional noturno e as cláusulas coletivas que fixam jornada ou repouso diferentes da EC 141. Para telefonistas, teleatendimento, motoristas de longa distância, petroleiros e outros regimes especiais, leia a Portaria 2.141 e a norma coletiva da categoria.</div>
+    <div class="more"><p>Portaria 2.041: 42h e dois repousos de 16/12/2026 a 15/12/2027 e 40h a partir de 16/12/2027 (art. 16), sem redução salarial nominal ou proporcional (art. 6º). Divisor 200 para 40h; durante as 42h, 210 (art. 10), preservados divisores mais favoráveis de norma coletiva, contrato ou regulamento (§ 6º). O repouso de dois dias pode ser incorporado ao salário-hora com majoração de 16,667%, discriminada no recibo (art. 11, § 5º). Nos serviços em que o trabalho em dias de repouso é permitido, escala de revezamento mensal aos domingos (art. 5º, § 2º) e pagamento em dobro, salvo folga compensatória na mesma semana (§ 6º); no comércio, o repouso deve coincidir com o domingo ao menos uma vez a cada três semanas (§ 4º).</p><p>Cláusulas coletivas incompatíveis com a EC 141 não produzem efeitos quando as obrigações se tornarem exigíveis (a Portaria 2.141, art. 14, alterou os arts. 4º e 13 da 2.041 para ressalvar os repousos diferidos dos regimes especiais); a regra se estende, no que couber, a acordos individuais de compensação, banco de horas e 12x36; o saldo de banco de horas até 15/12/2026 segue o acordo que o criou (art. 13). Quem tem diploma superior e ganha ao menos 2,5 vezes o teto do RGPS fica fora das regras de duração e controle de jornada, mas mantém os dois repousos; não vale se há controle por liberalidade ou por norma coletiva, nem para empregados públicos (art. 9º). O prazo de 90 dias da dupla visita conta por obrigação: 16/12/2026 e 16/12/2027 (art. 17).</p><p>Portaria 2.141: convenção ou acordo coletivo pode compensar a jornada de telefonistas, teleatendimento, minas de subsolo, artistas e técnicos de espetáculos, radialistas, serviços auxiliares de transporte aéreo e jornalistas (art. 3º), e diferir os repousos para o fim do ciclo de trabalho em motoristas de longa distância, petroleiros em unidades marítimas ou de difícil acesso, aquaviários embarcados, aeronautas e mineração em locais remotos (arts. 4º a 10), sem compensar saldos entre ciclos. NR-17: convenção ou acordo coletivo pode estabelecer regime compensatório de teleatendimento com até 7h12 e 36h semanais de 16/12/2026 a 15/12/2027 e 6h48 e 34h de 16/12/2027 a 15/12/2028, mantidos os dois repousos (item 11.2 do Anexo II); o limite de 6h diárias e 30h semanais vale a partir de 16/12/2028.</p><p>STF (nota de 2/12): a ADI 8.051 (CNI) questiona o Decreto 13.173 e a Portaria 2.041; a ADI 8.052 (CACB), regras da própria emenda. Dino lembra que a liminar de 12/11 manteve o cronograma da primeira etapa, a partir de 16/12, com ajustes, e que a análise virtual foi deslocada para o plenário físico por destaque de Fux. Não há data de julgamento.</p><p>Registro: a edição 020 não localizou a Portaria 2.041 no DOU de 23/11; ela saiu na edição extra 219-A. Li o texto em cópia do DOU hospedada pela ABMES e a 2.141 no PDF do Ministério do Trabalho; o endereço do in.gov.br não foi aberto.</p></div>
+    <div class="cf"><span class="pill p-wait">⚠ Em vigor — constitucionalidade em discussão no STF</span><button class="btn" data-more>Entenda os detalhes ▾</button><span class="fonte"><a href="https://abmes.org.br/arquivos/legislacoes/portaria-mte-no-2-041-2026-11-23-a4c7af75.pdf">Portaria 2.041 (cópia do DOU)</a> · <a href="https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/legislacao/portarias-1/portarias-vigentes-3/PortariaMTE2.141de2026formatada.pdf">Portaria 2.141 (MTE)</a> · <a href="https://noticias.stf.jus.br/postsnoticias/stf-requisita-informacoes-do-governo-federal-sobre-regulamentacao-da-escala-5x2/">Notícias STF · despacho de Dino</a></span></div>
+  </article>
+
+  <article class="card leg" id="m4" data-tags="all alto trib">
+    <div class="ch"><div class="row"><span class="tag t-trib">LC 239/2026 · Presumido</span><span><span class="dot d-alto"></span>Impacto alto</span><span>Movimento 04</span></div><h3>Ajuste fiscal vira lei: lucro presumido acima de R$ 5 milhões terá presunção 20% maior, e o Executivo ganha poder de reduzir compensações</h3></div>
+    <div class="fato">Lei Complementar 239, de 24/11/2026 (texto lido no Planalto; DOU extra de 24/11). O art. 4º altera o art. 4º da LC 224/2025: o acréscimo nos percentuais de presunção de regimes de base presumida passa de 10% para 20%. No lucro presumido, o acréscimo só incide sobre a parcela da receita bruta anual que passar de R$ 5 milhões (§ 5º do art. 4º da LC 224). Efeitos: 1º/1/2027, em geral; para tributos sujeitos à noventena ou ao art. 195, § 6º, da Constituição, a partir do primeiro dia do quarto mês seguinte à publicação (1º/3/2027, pela nossa contagem).</div>
+    <div class="acao"><b>↗ O que fazer na carteira</b>Refaça, para 2027, a simulação de lucro presumido contra lucro real em clientes acima de R$ 5 milhões de receita e avalie o efeito no caixa. Atenção: o art. 4º também reduz outros benefícios federais (isenção e alíquota zero passam a 20% da alíquota padrão, créditos limitados a 80%, base reduzida a 80%), o que alcança clientes com benefícios e créditos. Não conte com a redução de compensações do art. 6º-F: depende de ato do Executivo, que ainda não foi editado, pelo que apuramos.</div>
+    <div class="more"><p>A lei não nomeia IRPJ nem CSLL no art. 15. Pela leitura nossa, o IRPJ cairia em 1/1/2027 e a CSLL, contribuição do art. 195, § 6º, em 1/3/2027; aguarde a orientação da Receita sobre como aplicar a mudança no primeiro trimestre de 2027.</p><p>Art. 6º-F da LC 200 (incluído pelo art. 1º): o Executivo fica autorizado a reduzir a compensação do art. 74 da Lei 9.430/96, por ato que definirá percentuais (podem variar por valor ou tipo de crédito), desde que adotadas as medidas do art. 6º-C (limitação de empenho). A redução não alcança compensação de créditos de PIS/Pasep e Cofins com débitos de CBS (§ 2º). O art. 9º limita o regime especial do art. 106 da LC 214/2025 ao gasto tributário de 2026, corrigido pelo IPCA.</p><p>O art. 6º também limita a compensação previdenciária entre o RGPS e os regimes próprios (tratado no Brevis Previdenciário 021). O aprofundamento em lucro presumido e holding cabe ao Brevis Tributário.</p></div>
+    <div class="cf"><span class="pill p-ok">✔ Em vigor desde 24/11 — efeitos a partir de 2027</span><button class="btn" data-more>Entenda os detalhes ▾</button><span class="fonte"><a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm">Planalto · LC 239/2026</a> · <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm">Planalto · LC 224/2025</a></span></div>
+  </article>
+
+  <article class="card pen" id="m5" data-tags="all alto penal">
+    <div class="ch"><div class="row"><span class="tag t-pen">Congresso · EC 142/2026</span><span><span class="dot d-alto"></span>Impacto alto</span><span>Movimento 05</span></div><h3>EC 142/2026: Congresso promulga a reforma da segurança pública; regime penal especial para facções e milícias depende de lei</h3></div>
+    <div class="fato">Emenda Constitucional 142, de 3/12/2026, promulgada pelas Mesas da Câmara e do Senado; vigência na publicação (art. 6º; edição extra do DOU de 3/12, segundo o texto do Planalto). O art. 5º, XLVI-A manda a lei definir as atividades de organizações criminosas de alta periculosidade e o regime especial dos seus integrantes. O art. 144 passa a prever polícias municipais, reorganiza a polícia penal (§ 5º-A) e cria o Sistema Único de Segurança Pública (art. 144-A).</div>
+    <div class="acao"><b>↗ O que fazer na carteira</b>Nada muda ainda na dosimetria, na progressão, no ANPP ou na liberdade provisória: o texto diz “a lei definirá”. Acompanhe os projetos de regulamentação e já avalie, na defesa criminal, o impacto de futuras restrições. Atenção ao novo art. 49, V-A, que dá ao Congresso poder de sustar os atos normativos do CNJ e do CNMP que exorbitem do poder regulamentar em matéria de segurança pública, direito penal, processual penal e penitenciário.</div>
+    <div class="more"><p>O art. 5º, XLVI-A lista os pontos que a lei deverá disciplinar: prisão em estabelecimento de segurança máxima ou especial e, se necessário, RDD; restrição ou vedação de progressão de regime, liberdade provisória e ANPP; restrição de penas restritivas de direitos, sursis, livramento condicional, remição e saída temporária; medidas patrimoniais; expropriação de bens sem indenização; responsabilização de pessoa jurídica; proteção a quem noticiar ilícitos. Os novos incisos LXXX e LXXXI tratam da tutela judicial efetiva das vítimas e da execução da pena com o rigor necessário.</p><p>Outras mudanças: polícias municipais mediante condições (acreditação pelo conselho estadual, capacidade financeira, transformação das guardas que atenderem aos requisitos); PRF também em ferrovias e hidrovias; fundos de segurança pública e penitenciário, com 10% do superávit financeiro do Fundo Social a partir de 2027, em um terço ao ano, até a integralidade em 2029 (ADCT, art. 140). O art. 15, III-A, acrescenta ao rol do art. 15 “prisão provisória, durante o período de recolhimento”; o alcance dessa nova hipótese não é detalhado no texto e precisa ser confirmado.</p><p>Não localizamos ação contra a emenda. Os arts. 103-B, § 4º, I, e 130-A, § 2º, I, vedam atos do CNJ e do CNMP que atentem contra competências do Congresso.</p></div>
+    <div class="cf"><span class="pill p-ok">✔ Promulgada — eficácia plena depende de lei</span><button class="btn" data-more>Entenda os detalhes ▾</button><span class="fonte"><a href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm">Planalto · EC 142/2026</a></span></div>
+  </article>
+
+  <article class="card tst" id="m6" data-tags="all trab">
+    <div class="ch"><div class="row"><span class="tag t-tst">TST · Tema 112</span><span><span class="dot d-medio"></span>Impacto médio</span><span>Movimento 06</span></div><h3>Benefício assistencial pago por empresas via sindicato: TST fixa tese e exige quatro salvaguardas</h3></div>
+    <div class="fato">Pleno do TST, 25/11/2026, incidente de recurso repetitivo (IncJulgRREmbRep-0011624-72.2023.5.18.0015), por maioria; relatora Liana Chaib. Contribuição das empresas para o sindicato profissional é inválida. Já a norma coletiva que obriga as empresas da categoria a custear benefício assistencial aos trabalhadores, mesmo arrecadado pelo sindicato ou por gestora, é válida se os valores forem integralmente aplicados nos benefícios e na administração, com transparência.</div>
+    <div class="acao"><b>↗ O que fazer na carteira</b>Revise cláusulas de “benefício social familiar” em convenções: confira se há benefícios e beneficiários definidos para toda a categoria, patrimônio e contabilidade segregados do sindicato, gestão por organização especializada ou órgão paritário e prestação de contas anual auditada. Faltando um requisito, o sindicato é quem precisa provar a aplicação integral. O acórdão não foi localizado: confira a redação final antes de ajuizar ou contestar.</div>
+    <div class="more"><p>A tese traz três itens: (1) é inválida norma coletiva que institua contribuição ou aporte das empresas em favor do sindicato profissional, por ato antissindical; (2) não viola essa vedação a norma que obriga as empresas, independentemente de filiação, a custear benefício assistencial aos trabalhadores; (3) a presunção de validade do item 2 exige as quatro salvaguardas acima. Os requisitos do item 3 valem para normas coletivas celebradas após a publicação do acórdão.</p><p>Vencidos: Maria Cristina Peduzzi e os ministros Ives Gandra Filho, Alexandre Ramos e Amaury Rodrigues (retiravam os itens 2 e 3); Sérgio Pinto Martins ficou vencido só quanto ao item 3. Caso concreto: cláusula de R$ 22 por empregado ao mês, em ação do sindicato dos comerciários de Goiás contra uma prestadora de serviços.</p></div>
+    <div class="cf"><span class="pill p-ok">✔ Tese fixada — acórdão a publicar</span><button class="btn" data-more>Entenda os detalhes ▾</button><span class="fonte"><a href="https://www.tst.jus.br/-/tst-estabelece-condicoes-para-validade-de-contribuicoes-de-empresas-a-sindicatos">Notícias TST · Tema 112</a></span></div>
+  </article>
+
+</section>
+
+<section id="radar">
+  <h2 class="sec">Radar de tribunais</h2>
+  <div class="radar">
+    <div class="rd"><span class="tag t-stf">STF</span><h4>Piso do magistério: estados e municípios devem ajustar o piso inicial</h4>Temas 1.324 (ARE 1.502.069, relator Toffoli) e 1.218 (RE 1.326.541, relator Zanin), Plenário, 26/11, por maioria (nota do STF). Sem o ajuste até o fim do exercício em que saiu a norma federal, o Judiciário pode aplicar o reajuste, independentemente de lei local; reflexo nas demais faixas da carreira só com lei específica. A proposta de Gilmar de 24 meses ficou vencida. Tese literal e acórdão: não localizados.</div>
+    <div class="rd"><span class="tag t-stf">STF</span><h4>Pauta do Plenário de 9 e 10/12</h4>Constam a ADI 7.768 (OAB; monitoramento de conversas entre presos e advogados em presídios de segurança máxima), ADI 5.905 (consulta a povos indígenas em obras), RE 1.447.945 (Tema 1.310, militar com HIV), ADPF 1.181 e a continuação da Rcl 78.354 (já tratada na edição 020). Pauta sujeita a mudança (nota do STF de 1/12).</div>
+    <div class="rd"><span class="tag t-stf">STF</span><h4>Plenário Virtual de 4 a 15/12: além da Dosimetria</h4>RE 1.296.829 (Tema 1.121, dados fiscais da Receita ao MP Eleitoral sem ordem judicial), ADI 7.370 (reinclusão de inadimplentes no Refis), RE 990.115-ED (Tema 1.113, ICMS sobre subvenção a consumidores de baixa renda) e ADPF 1.362 (segundo turno no Rio de Janeiro). Sem resultado até a apuração (nota do STF de 4/12).</div>
+    <div class="rd"><span class="tag t-stj">STJ</span><h4>Tema 929: devolução em dobro no CDC não exige dolo ou culpa</h4>Julgado em 15/9 pela Corte Especial (REsp 1.963.770/CE, relator Humberto Martins, por maioria), DJEN de 3/11 e Informativo 911 de 24/11: é anterior ao período e entra aqui pela divulgação. Basta cobrança contrária à boa-fé objetiva; o silêncio ou a recusa diante de pedido prévio, ainda que informal, é indício suficiente; o fornecedor prova que agiu de boa-fé; divergência jurisprudencial ou nulidade posterior da cláusula é “engano justificável”. Modulação: o Informativo registra a proposta de afastá-la também nos contratos privados; confira no acórdão.</div>
+    <div class="rd"><span class="tag t-stj">STJ</span><h4>Milhas aéreas entram na herança (3ª Turma, 1/12)</h4>Por unanimidade, relator Villas Bôas Cueva: milhas têm natureza patrimonial, e a cláusula do Smiles que cancela os pontos com a morte do titular é abusiva; a Turma tinha decidido o contrário em 2022 (programa da TAM). Caso concreto, sem tese. Fonte única: Migalhas; acórdão e notícia oficial não localizados.</div>
+    <div class="rd"><span class="tag t-tst">TST</span><h4>12x36 e banco de horas na mesma norma coletiva: SDI-1 decide por 7 a 6</h4>Em 3/12, a SDI-1 (relator Balazeiro) considerou inválida a combinação para os mesmos empregados e restabeleceu a condenação por horas extras (caso da Fundação Universidade de Passo Fundo). Embargos em caso concreto, sem tese vinculante; fonte única (Migalhas). Veja também o art. 13 da Portaria MTE 2.041 (Movimento 03).</div>
+    <div class="rd"><span class="tag t-trib">Tributário</span><h4>CBS: CAE analisa em 8/12 a alíquota de 11,3% do TCU</h4>Reunião da CAE na terça (8/12), às 10h; relator Eduardo Braga. O TCU calculou 11,3468% (arredondado para 11,3%), com redutor de 44,16% nas compras públicas (Acórdão 2.933/2026). O Senado deve fixar a alíquota de referência por resolução até 15/12 (Agência Senado, 4/12). Resultado da reunião não conhecido na apuração.</div>
+    <div class="rd"><span class="tag t-cn">Congresso</span><h4>PL 4.186/2021: prazo de sanção termina em 10/12</h4>Reparação civil em 20 anos para crimes sexuais na infância (edição 020). Em 7/12 a página do Congresso ainda mostra “aguardando sanção”, e o índice de leis do Planalto, até a Lei 15.566 (3/12), não traz lei sobre o tema. Prazo de 10/12 segundo o Senado. Sem sanção nem veto localizados.</div>
+    <div class="rd"><span class="tag t-trib">Receita</span><h4>Consulta pública: tributação mínima das altas rendas e dividendos, até 9/12</h4>Minuta de IN da Receita (nota de 27/11): apuração do IRPF mínimo na DAA, redutor e retenção na fonte sobre lucros e dividendos e crédito para beneficiários no exterior, com base na Lei 15.270/2025. Ainda é minuta, sem ato publicado. Planejamento de distribuição de lucros: acompanhe.</div>
+    <div class="rd"><span class="tag t-cn">Remissão</span><h4>Previdenciário 021</h4>STJ fixa prazo decadencial único de 10 anos para revisar o ato de concessão (Tema 1.370), o art. 6º da LC 239 limita a compensação previdenciária e a Justiça Federal absorve gradualmente as ações previdenciárias da competência delegada. Veja o Brevis Previdenciário nº 021.</div>
+    <div class="rd full"><span class="tag t-cn">Curadoria</span><h4>O que deixamos de fora</h4>Estatuto do Aprendiz (PL 6.461/2019) e mercados digitais (PL 4.675/2025), só por fonte secundária; Decreto 13.194/2026 (regulamento da CBS), cuja ementa lemos no Planalto, mas não o conteúdo; MP 1.399/2026 (Imposto Seletivo); TST Temas 318 a 320 (sessão de 19/11, divulgação por fonte secundária); julgados de turma do STJ dos Informativos 911 e 912 (taxa de fruição em lote, bem de família, intimação da Defensoria), de novembro. Preferimos não publicar o que não conseguimos checar.</div>
+  </div>
+</section>
+
+<section id="acao">
+  <h2 class="sec">Painel de ação — tudo que você precisa fazer, por movimento</h2>
+  <div class="tabs" id="tabs">
+    <button class="tab on" data-p="p1">✅ Passo a passo</button><button class="tab" data-p="p2">👥 Clientes para mapear</button><button class="tab" data-p="p3">⚠ Cuidados</button><button class="tab" data-p="p4">📚 Fontes</button>
+  </div>
+  <div class="panel on" id="p1">
+    <div class="prog" id="prog">0 de 6 feitos</div>
+    <label class="chk"><input type="checkbox"><span>Acompanhar a proclamação da Lei da Dosimetria (até 15/12) antes de orientar pedidos na execução penal.</span><a class="ref" href="#m1">Mov. 01 ↑</a></label>
+    <label class="chk"><input type="checkbox"><span>Conferir a data da ata da ADI 6.002 e ajustar as iniciais trabalhistas novas (valor por pedido ou estimativa justificada).</span><a class="ref" href="#m2">Mov. 02 ↑</a></label>
+    <label class="chk"><input type="checkbox"><span>Mapear escalas, banco de horas, 12x36, divisor e cláusulas coletivas para a transição de 16/12 (Portarias 2.041 e 2.141).</span><a class="ref" href="#m3">Mov. 03 ↑</a></label>
+    <label class="chk"><input type="checkbox"><span>Refazer a simulação de 2027 para clientes no lucro presumido acima de R$ 5 milhões de receita e rever benefícios e créditos afetados pelo art. 4º.</span><a class="ref" href="#m4">Mov. 04 ↑</a></label>
+    <label class="chk"><input type="checkbox"><span>Acompanhar projetos de regulamentação da EC 142 (regime penal especial) e o novo art. 49, V-A (atos normativos do CNJ e do CNMP que exorbitem do poder regulamentar).</span><a class="ref" href="#m5">Mov. 05 ↑</a></label>
+    <label class="chk"><input type="checkbox"><span>Revisar cláusulas de benefício assistencial em convenções coletivas contra os quatro requisitos do Tema 112.</span><a class="ref" href="#m6">Mov. 06 ↑</a></label>
+  </div>
+  <div class="panel" id="p2">
+    <div class="chk"><span><b>Defensores de condenados por crimes contra o Estado Democrático de Direito</b> — execução e eventual aplicação da lei.</span><a class="ref" href="#m1">Mov. 01</a></div>
+    <div class="chk"><span><b>Escritórios trabalhistas e empresas</b> que ajuízam ou contestam reclamações — valor por pedido.</span><a class="ref" href="#m2">Mov. 02</a></div>
+    <div class="chk"><span><b>Empresas com escala 6x1, 12x36, banco de horas e regimes especiais</b> (comércio, saúde, teleatendimento, transporte).</span><a class="ref" href="#m3">Mov. 03</a></div>
+    <div class="chk"><span><b>Empresas no lucro presumido</b> com receita acima de R$ 5 milhões e clientes com benefícios fiscais ou créditos federais.</span><a class="ref" href="#m4">Mov. 04</a></div>
+    <div class="chk"><span><b>Advocacia criminal</b> e clientes ligados a facções, milícias ou segurança pública.</span><a class="ref" href="#m5">Mov. 05</a></div>
+    <div class="chk"><span><b>Empresas de categorias com cláusula de benefício assistencial</b> e sindicatos profissionais.</span><a class="ref" href="#m6">Mov. 06</a></div>
+  </div>
+  <div class="panel" id="p3">
+    <div class="chk"><span><b>Dosimetria:</b> maioria de seis votos por contagem nossa; julgamento aberto até 15/12; sem acórdão; a suspensão de 9/5 foi nas execuções do 8 de janeiro, e não confirmamos se segue após os votos de dezembro.</span><a class="ref" href="#m1">Mov. 01</a></div>
+    <div class="chk"><span><b>ADI 6.002:</b> placar por contagem nossa; ata e acórdão não localizados; só vale para ações após a ata.</span><a class="ref" href="#m2">Mov. 02</a></div>
+    <div class="chk"><span><b>6x1:</b> texto das portarias lido em cópia do DOU (2.041) e no PDF do MTE (2.141); constitucionalidade em discussão no STF; sem data de julgamento.</span><a class="ref" href="#m3">Mov. 03</a></div>
+    <div class="chk"><span><b>LC 239:</b> a divisão por tributo (IRPJ em 1/1/2027, CSLL em 1/3/2027) é leitura nossa; o art. 6º-F depende de ato do Executivo.</span><a class="ref" href="#m4">Mov. 04</a></div>
+    <div class="chk"><span><b>EC 142:</b> o regime especial depende de lei; o alcance do art. 15, III-A, precisa ser confirmado.</span><a class="ref" href="#m5">Mov. 05</a></div>
+    <div class="chk"><span><b>TST Tema 112:</b> acórdão não localizado; requisitos valem para normas coletivas posteriores à publicação do acórdão.</span><a class="ref" href="#m6">Mov. 06</a></div>
+  </div>
+  <div class="panel" id="p4">
+    <div class="src"><b>01</b><span><a href="https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-do-plenario-virtual-desta-semana-11/">Notícias STF — Plenário Virtual de 4 a 15/12</a> · <a href="https://noticias.stf.jus.br/postsnoticias/relator-suspende-aplicacao-da-lei-da-dosimetria-a-execucoes-penais-no-stf/">STF — suspensão de 9/5</a> · <a href="https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-favor-da-lei-da-dosimetria">Agência Brasil — Dosimetria</a></span></div>
+    <div class="src"><b>02</b><span><a href="https://noticias.stf.jus.br/postsnoticias/stf-valida-exigencia-de-indicacao-de-valor-em-acoes-trabalhistas/">Notícias STF — ADI 6.002</a> · fonte oficial</span></div>
+    <div class="src"><b>03</b><span><a href="https://abmes.org.br/arquivos/legislacoes/portaria-mte-no-2-041-2026-11-23-a4c7af75.pdf">Portaria MTE 2.041/2026 (cópia do DOU)</a> · <a href="https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/legislacao/portarias-1/portarias-vigentes-3/PortariaMTE2.141de2026formatada.pdf">Portaria MTE 2.141/2026</a> · <a href="https://noticias.stf.jus.br/postsnoticias/stf-requisita-informacoes-do-governo-federal-sobre-regulamentacao-da-escala-5x2/">Notícias STF — despacho de Dino</a></span></div>
+    <div class="src"><b>04</b><span><a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm">Planalto — LC 239/2026</a> · <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm">Planalto — LC 224/2025</a></span></div>
+    <div class="src"><b>05</b><span><a href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm">Planalto — EC 142/2026</a> · fonte oficial</span></div>
+    <div class="src"><b>06</b><span><a href="https://www.tst.jus.br/-/tst-estabelece-condicoes-para-validade-de-contribuicoes-de-empresas-a-sindicatos">Notícias TST — Tema 112</a> · fonte oficial</span></div>
+    <div class="src"><b>07</b><span><a href="https://noticias.stf.jus.br/postsnoticias/estados-e-municipios-devem-observar-piso-salarial-nacional-de-professores-da-educacao-basica-decide-stf/">Notícias STF — piso do magistério</a> · <a href="https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-da-pauta-do-plenario-do-stf-para-dezembro/">Notícias STF — pauta de dezembro</a></span></div>
+    <div class="src"><b>08</b><span><a href="https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0911">STJ — Informativo 911 (Tema 929)</a> · <a href="https://www.migalhas.com.br/quentes/469706/stj-reconhece-que-milhas-aereas-podem-ser-transmitidas-a-herdeiros">Migalhas — milhas</a> · <a href="https://www.migalhas.com.br/quentes/469797/tst-invalida-uso-simultaneo-de-banco-de-horas-e-escala-12x36">Migalhas — SDI-1, 12x36</a></span></div>
+    <div class="src"><b>09</b><span><a href="https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae">Agência Senado — CAE e CBS</a> · <a href="https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos">Receita — consulta pública</a> · <a href="https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4186-2021">Congresso — PL 4.186/2021</a> · <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/_leis2026.htm">Planalto — leis de 2026</a></span></div>
+    <div class="src"><b>✓</b><span><b>Verificação (dupla):</b> conferência própria nas fontes primárias (Planalto, STF, TST, PDFs do DOU) + agente verificador independente (Claude, contexto limpo) + ChatGPT e Gemini, com reverificação de cada apontamento na fonte antes de aceitar. <b>Corrigido após a verificação:</b> alcance da suspensão de 9/5 na Dosimetria (a nota do STF não a limita a uma lista de execuções, e as fontes não divergem); texto literal do art. 49, V-A da EC 142 (atos normativos que exorbitem do poder regulamentar); polícia penal; a Portaria 2.141 altera a 2.041 (arts. 4º e 13); NR-17 só por norma coletiva; “dobro” refere-se ao trabalho em dias de repouso; o art. 4º da LC 239 também reduz outros benefícios; conselho sobre holdings retirado. <b>Rejeitado:</b> retirar “podem variar por valor ou tipo de crédito” (consta do § 1º do art. 6º-F); dúvidas do TST Tema 112 sobre inversão do ônus e normas posteriores (a tese literal, lida no site do TST, traz as duas coisas). <b>Sem confirmação independente:</b> TST Tema 112 e piso do magistério (o verificador não abriu o TST nem o STF; lemos as notas oficiais). O Gemini informou que não tinha acesso a fontes de 2026; o ChatGPT trouxe só refinamentos de redação.</span></div>
+  </div>
+</section>
+
+<section id="curio">
+  <div class="curio"><div class="k">💡 Curiosidade jurídica</div>Na mesma semana, dois textos mexem na punição penal em sentidos opostos. A EC 142 manda a lei endurecer sanções e criar regime especial para facções e milícias (art. 5º, XLVI-A), mas só produzirá esse efeito quando a lei vier. Já a Lei 15.402/2026, que o STF tem maioria para validar, abranda a dosimetria em crimes contra o Estado Democrático de Direito e já existe, embora sua aplicação nas execuções do 8 de janeiro tenha sido suspensa em 9/5 até o julgamento do mérito.</div>
+</section>
+
+<footer><b>Brevis Semanal</b>Edição nº 021 · 7 de dezembro de 2026 · Curadoria Jean Barbosa<br>Briefing informativo; não constitui opinião legal. Verifique as fontes antes de aplicar qualquer tese.</footer>
+</div>
+<script>
+document.querySelectorAll('[data-more]').forEach(function(b){b.addEventListener('click',function(){var c=b.closest('.card');c.classList.toggle('open');b.textContent=c.classList.contains('open')?'Recolher ▴':'Entenda os detalhes ▾'})});
+document.getElementById('chips').addEventListener('click',function(e){var f=e.target.getAttribute('data-f');if(!f)return;document.querySelectorAll('.chip').forEach(function(c){c.classList.toggle('on',c===e.target)});document.querySelectorAll('.card').forEach(function(c){c.classList.toggle('hide',c.getAttribute('data-tags').split(' ').indexOf(f)<0)})});
+document.getElementById('tabs').addEventListener('click',function(e){var p=e.target.getAttribute('data-p');if(!p)return;document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('on',t===e.target)});document.querySelectorAll('.panel').forEach(function(x){x.classList.toggle('on',x.id===p)})});
+var TOT=document.querySelectorAll('#p1 input').length;
+document.querySelectorAll('#p1 input').forEach(function(i){i.addEventListener('change',function(){i.closest('.chk').classList.toggle('done',i.checked);var n=document.querySelectorAll('#p1 input:checked').length;document.getElementById('prog').textContent=n+' de '+TOT+' feitos'})});
+</script>
+</body>
+</html>
