@@ -267,6 +267,10 @@ Esta seção existe para que o padrão de rigor do Brevis melhore edição após
 
 **Técnica para ler o ChatGPT quando a extração de texto é negada:** usar `document.querySelector('main').innerText` em fatias de cerca de 1.300 caracteres (a ferramenta de JavaScript trunca saídas longas e bloqueia textos com endereços de URL), ou `read_page`. O Gemini funciona em modo visitante.
 
+**Sigla e data de ato se conferem no texto oficial (lição de 14/12/2026, Semanal 022):** as Agências Senado e Câmara grafaram “RCA e RCI”, e o art. 36 do texto do PL 6.155 traz CRI e CRA; a IN RFB 2.355 é datada de 4/12, mas só saiu no DOU de 11/12, e o texto a tratava como anterior ao período. Lista de títulos, alíquotas e siglas: abrir o texto do projeto. Data de ato normativo: conferir a publicação, não a assinatura.
+
+**Emenda que muda lista deixa lei antiga para trás, e ação não contesta tudo (14/12/2026):** a EC 143 tirou o DF do art. 109, § 2º, mas o art. 51, parágrafo único, do CPC ainda o cita; procurar a norma infraconstitucional antes de dar conselho de foro. E o selo “OAB contesta” só vale para os dispositivos que a petição impugna: ler o rol.
+
 ---
 
 ## 12. ASSUNTO DO MOMENTO (bloco opcional, só quando houver tema forte)
