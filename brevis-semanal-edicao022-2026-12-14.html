@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Brevis Semanal nº 022 — 14/12/2026</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{--azul-escuro:#0f0e0c;--azul-meio:#2E1811;--azul-claro:#1a4c8c;--dourado:#c8371a;--dourado-claro:#E8C6BC;--branco:#f7f4ee;--cinza-claro:#F0E9D8;--texto:#3A3A3A;--sub:#777;--alerta:#A8230E;--alerta-claro:#FDF0EE;--verde:#1A5E3A;--verde-claro:#EAF5EE;--ambar:#B45309;--ambar-claro:#FFF3E0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#2E1811;font-family:'DM Sans',sans-serif;color:var(--texto);-webkit-font-smoothing:antialiased}
+.wrap{max-width:880px;margin:0 auto;background:var(--branco);min-height:100vh;box-shadow:0 0 80px rgba(0,0,0,.5)}
+.mono{font-family:'DM Mono',monospace}
+/* topo compacto */
+.top{background:repeating-linear-gradient(135deg,rgba(247,244,238,.022) 0,rgba(247,244,238,.022) 1px,transparent 1px,transparent 9px),radial-gradient(circle at 85% 0%,#3a2118 0%,transparent 55%),#14100d;padding:26px 32px 22px;color:var(--branco);position:relative;overflow:hidden}
+.top:after{content:'';position:absolute;right:-50px;top:-50px;width:200px;height:200px;border:1px solid rgba(200,55,26,.2);border-radius:50%}
+.eyebrow{font:500 9px 'DM Mono',monospace;letter-spacing:3px;text-transform:uppercase;color:var(--dourado);opacity:.85}
+.top h1{font:900 32px 'Playfair Display',serif;letter-spacing:-.6px;margin:8px 0 4px}
+.top h1 span{color:var(--dourado)}
+.meta{display:flex;gap:22px;flex-wrap:wrap;font-size:12px;color:rgba(250,250,248,.7);margin-top:10px}
+.meta b{color:var(--dourado-claro);font:500 9px 'DM Mono',monospace;letter-spacing:1.5px;text-transform:uppercase;display:block;opacity:.8}
+/* nav fixa */
+.nav{position:sticky;top:0;z-index:20;background:var(--azul-meio);display:flex;gap:2px;padding:8px 20px;overflow-x:auto;border-bottom:2px solid var(--dourado)}
+.nav a{font:500 10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase;color:rgba(232,198,188,.75);text-decoration:none;padding:7px 12px;border-radius:4px;white-space:nowrap}
+.nav a:hover,.nav a.on{background:rgba(200,55,26,.18);color:var(--dourado-claro)}
+section{padding:28px 32px;scroll-margin-top:50px}
+h2.sec{font:700 11px 'DM Mono',monospace;letter-spacing:2.5px;text-transform:uppercase;color:var(--azul-claro);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+h2.sec:after{content:'';flex:1;height:1px;background:linear-gradient(to right,var(--dourado),transparent);opacity:.4}
+/* 30 segundos */
+.quick{background:repeating-linear-gradient(135deg,rgba(247,244,238,.022) 0,rgba(247,244,238,.022) 1px,transparent 1px,transparent 9px),radial-gradient(circle at 100% 0%,#3a2118 0%,transparent 60%),#1a1411;color:var(--branco);border-top:3px solid var(--dourado);border-radius:10px;padding:6px 0;margin:22px 32px 0}
+.quick h3{font:500 10px 'DM Mono',monospace;letter-spacing:2.5px;text-transform:uppercase;color:var(--dourado);padding:14px 20px 8px}
+.q{display:flex;gap:12px;align-items:flex-start;padding:11px 20px;border-top:1px solid rgba(247,244,238,.09);text-decoration:none;color:inherit;cursor:pointer}
+.q:hover{background:rgba(247,244,238,.06)}
+.q .n{font:500 11px 'DM Mono',monospace;color:var(--dourado);width:20px;padding-top:2px}
+.q .t{flex:1;font-size:14px;line-height:1.4}
+.q .t small{display:block;color:rgba(247,244,238,.55);font-size:11.5px;margin-top:2px}
+.tag{font:500 9px 'DM Mono',monospace;letter-spacing:1px;text-transform:uppercase;padding:3px 8px;border-radius:12px;white-space:nowrap}
+.t-stf{background:#F5E8C0;color:#8B5E00}.t-tst{background:#FBEAE5;color:#a02a12}.t-pgfn{background:#E8F5EE;color:#1a6b42}.t-trib{background:#E8F5EE;color:#1a6b42}.t-inss{background:#FDE0DA;color:#A8230E}.t-tnu{background:#DCE8F7;color:#2B5797}.t-cjf{background:#D9E2F7;color:#1A3A8B}.t-cn{background:#D9E6F3;color:#1A3A6B}.t-stj{background:#E8DBF0;color:#5A2E7A}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:6px}
+.d-alto{background:#1A5E3A}.d-medio{background:#c8a14a}
+/* em alta */
+.hot{margin:18px 32px 0;border:1px solid var(--dourado);border-left:5px solid var(--dourado);background:linear-gradient(135deg,#FBEAE5,#fff);border-radius:8px;padding:18px 20px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center}
+.hot .k{font:500 9px 'DM Mono',monospace;letter-spacing:2.5px;text-transform:uppercase;color:var(--ambar)}
+.hot h3{font:700 19px 'Playfair Display',serif;color:var(--azul-escuro);line-height:1.25;margin:6px 0}
+.hot p{font-size:13px;line-height:1.6}
+.hot .nums{display:flex;flex-direction:column;gap:6px;text-align:center}
+.hot .nums div{background:var(--azul-escuro);color:var(--dourado-claro);border-radius:8px;padding:8px 14px;font:700 20px 'Playfair Display',serif}
+.hot .nums small{display:block;font:400 8.5px 'DM Mono',monospace;letter-spacing:1px;color:rgba(250,250,248,.6);text-transform:uppercase}
+@media(max-width:640px){.hot{grid-template-columns:1fr}.hot .nums{flex-direction:row;justify-content:center}}
+/* filtros */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip{border:1px solid #D8D2C2;background:#fff;border-radius:20px;padding:6px 14px;font:500 11px 'DM Sans',sans-serif;cursor:pointer;color:var(--texto)}
+.chip.on{background:var(--azul-meio);color:var(--dourado-claro);border-color:var(--azul-meio)}
+/* cards */
+.card{border:1px solid #DDD5C3;border-radius:12px;margin-bottom:34px;background:#fff;overflow:hidden;border-left:6px solid var(--azul-claro);box-shadow:0 8px 22px rgba(46,24,17,.12)}
+.card.stf{border-left-color:#c8a14a}.card.tst{border-left-color:#c8371a}.card.pgfn{border-left-color:#1a6b42}.card.inss{border-left-color:#D9634A}.card.cjf{border-left-color:#4D6FC9}.card.tnu{border-left-color:#6C97C9}.card.stj{border-left-color:#8B5EA8}.card.cn{border-left-color:#6C97C9}
+.card.hide{display:none}
+.ch{padding:16px 18px 12px;background:#FBF8F1;border-bottom:1px solid #EFE7D6}
+.ch .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px;font:500 9px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase;color:var(--sub)}
+.ch h3{font:700 17px 'Playfair Display',serif;color:var(--azul-escuro);line-height:1.3}
+.fato{padding:14px 18px 4px;font-size:13.5px;line-height:1.6}
+.acao{margin:10px 18px;background:var(--verde-claro);border-left:3px solid var(--verde);border-radius:6px;padding:10px 14px;font-size:13px;line-height:1.55}
+.acao b{display:block;font:500 9px 'DM Mono',monospace;letter-spacing:2px;text-transform:uppercase;color:var(--verde);margin-bottom:3px}
+.acao.warn{background:var(--ambar-claro);border-color:var(--ambar)}.acao.warn b{color:var(--ambar)}
+.more{display:none;padding:2px 18px 14px;font-size:13px;line-height:1.7;color:#4a4a4a}
+.more p{margin-bottom:10px}
+.card.open .more{display:block}
+.cf{display:flex;justify-content:space-between;align-items:center;padding:10px 18px;border-top:1px solid #EFEBE0;background:#FBFAF6;gap:10px;flex-wrap:wrap}
+.pill{font:500 9px 'DM Mono',monospace;letter-spacing:1px;text-transform:uppercase;padding:3px 10px;border-radius:12px}
+.p-ok{background:var(--verde-claro);color:var(--verde)}.p-wait{background:var(--ambar-claro);color:var(--ambar)}
+.btn{border:0;background:none;color:var(--azul-claro);font:600 12px 'DM Sans',sans-serif;cursor:pointer;padding:4px 0}
+.btn:hover{color:var(--azul-escuro)}
+.fonte{font-size:11px;color:var(--sub)}
+.fonte a{color:var(--azul-claro)}
+/* radar */
+.radar{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:640px){.radar{grid-template-columns:1fr}}
+.rd{border:1px solid #E4DFD2;border-radius:10px;padding:14px 16px;background:#fff;font-size:12.5px;line-height:1.55}
+.rd .tag{margin-bottom:8px;display:inline-block}
+.rd h4{font:700 14px 'Playfair Display',serif;color:var(--azul-escuro);line-height:1.3;margin-bottom:6px}
+.rd.full{grid-column:1/-1}
+/* painel de acao */
+.tabs{display:flex;gap:4px;border-bottom:2px solid #E4DFD2;margin-bottom:16px;overflow-x:auto}
+.tab{background:none;border:0;padding:11px 16px;font:600 12.5px 'DM Sans',sans-serif;color:var(--sub);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap}
+.tab.on{color:var(--azul-escuro);border-bottom-color:var(--dourado)}
+.panel{display:none}.panel.on{display:block}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid #E4DFD2;border-radius:8px;margin-bottom:8px;background:#fff;font-size:13px;line-height:1.55}
+.chk input{margin-top:4px;accent-color:var(--azul-meio);width:16px;height:16px;flex-shrink:0}
+.chk.done{opacity:.5;text-decoration:line-through}
+.chk .ref{font:500 9px 'DM Mono',monospace;color:var(--azul-claro);text-decoration:none;white-space:nowrap;margin-left:auto;padding-left:8px}
+.prog{font:500 11px 'DM Mono',monospace;color:var(--sub);margin-bottom:10px}
+.src{display:flex;gap:10px;font-size:12.5px;line-height:1.5;padding:9px 0;border-bottom:1px solid #EFEBE0}
+.src b{font:500 10px 'DM Mono',monospace;color:var(--dourado);min-width:22px}
+.src a{color:var(--azul-claro);text-decoration:none;font-weight:500}
+.curio{background:var(--azul-escuro);color:var(--branco);border-radius:10px;padding:20px 22px;font-size:13.5px;line-height:1.7}
+.curio .k{font:500 9px 'DM Mono',monospace;letter-spacing:2.5px;text-transform:uppercase;color:var(--dourado);margin-bottom:8px}
+footer{background:var(--azul-escuro);color:rgba(250,250,248,.5);text-align:center;padding:24px;font-size:11px;line-height:1.7}
+footer b{display:block;font:900 18px 'Playfair Display',serif;color:var(--branco);margin-bottom:4px}
+.proto{background:#2E1811;color:#E8C6BC;font:500 10px 'DM Mono',monospace;letter-spacing:1.5px;text-align:left;padding:10px 32px}
+
+.t-mte{background:#E3F0E8;color:#1a5e3a}.t-leg{background:#E8F5EE;color:#1a6b42}.t-pen{background:#E6E3F5;color:#3b2f8a}.t-ag{background:#F0E9D8;color:#6b4f12}
+.card.mte{border-left-color:#1a6b42}.card.leg{border-left-color:#1a6b42}.card.pen{border-left-color:#5b4fc9}
+</style></head>
+<body>
+<div class="wrap">
+<div class="proto"><a href="index.html" style="color:inherit;text-decoration:none">← VOLTAR PARA O ARQUIVO DE EDIÇÕES</a></div>
+<div class="top">
+  <div class="eyebrow">Brevis · Vertical Jurídica Geral · Curadoria Jean Barbosa</div>
+  <h1>Brevis <span>Semanal</span></h1>
+  <div class="meta"><div><b>Data</b>14 de dezembro de 2026</div><div><b>Edição</b>022</div><div><b>Período</b>08/12 a 14/12</div><div><b>Leitura</b>2 min (resumo) · 9 min (completa)</div></div>
+</div>
+<nav class="nav" id="nav">
+  <a href="#resumo" class="on">Resumo</a><a href="#alta">Em alta</a><a href="#movs">Movimentos</a><a href="#radar">Radar</a><a href="#acao">Painel de ação</a><a href="#curio">Curiosidade</a>
+</nav>
+
+<div class="quick" id="resumo">
+  <h3>Em 30 segundos — toque para ir ao detalhe</h3>
+  <a class="q" href="#m1"><span class="n">01</span><span class="t"><span class="dot d-alto"></span>6x1: STF julga a transição no mérito; 3 votos a 0 para manter o início na quarta (16)<small>ADIs 8.041, 8.042, 8.051 e 8.052 · placar parcial em 14/12 · encerra 15/12</small></span><span class="tag t-stf">STF</span></a>
+  <a class="q" href="#m2"><span class="n">02</span><span class="t"><span class="dot d-alto"></span>EC 143: precatórios federais ganham incidente no CNJ e conciliação; Constituição deixa de citar o DF como foro contra a União<small>Publicada em 13/12 · União tem 30 dias para abrir o incidente · o CPC ainda cita o DF</small></span><span class="tag t-cn">Emenda</span></a>
+  <a class="q" href="#m3"><span class="n">03</span><span class="t"><span class="dot d-alto"></span>Ajuste fiscal vai à sanção: IR de 5% em LCI, LCA e afins, CSLL maior para bancos, Cide-Digital<small>PL 6.155/2026 · aprovado em 10/12 · sem sanção localizada até a apuração</small></span><span class="tag t-trib">Tributário</span></a>
+  <a class="q" href="#m4"><span class="n">04</span><span class="t"><span class="dot d-alto"></span>Senado fixa a alíquota de referência da CBS em 10,5% para 2027<small>Resolução SF 61/2026 · DOU 11/12 · CNS pede 90 dias ao STF</small></span><span class="tag t-trib">Tributário</span></a>
+  <a class="q" href="#m5"><span class="n">05</span><span class="t"><span class="dot d-medio"></span>STJ: IRPJ e CSLL sobre crédito ilíquido incidem no deferimento da habilitação<small>Tema 1.362 · 1ª Seção · 9/12 · acórdão a publicar</small></span><span class="tag t-stj">STJ</span></a>
+  <a class="q" href="#m6"><span class="n">06</span><span class="t"><span class="dot d-medio"></span>Lei 15.579: vítima de crime sexual na infância ou adolescência tem 20 anos, a partir dos 18, para pedir reparação<small>Art. 206, § 6º, do Código Civil · DOU 10/12</small></span><span class="tag t-leg">Lei nova</span></a>
+  <a class="q" href="#radar"><span class="n">+</span><span class="t"><span class="dot d-medio"></span>No Radar: Dosimetria, Tema 1.310 (HIV militar), foro contra bancos, odontologia (Tema 1.427), PIS/Cofins na CBS<small>Itens de acompanhamento e julgados anteriores ao período</small></span><span class="tag t-stj">Radar</span></a>
+</div>
+
+<div class="hot" id="alta">
+  <div>
+    <div class="k">🔥 Assunto do momento</div>
+    <h3>EC 143 abre caminho para empresas voltarem a doar a campanhas; falta a lei</h3>
+    <p><b>O que está bombando.</b> A emenda do ajuste fiscal, promulgada em 11/12, também autorizou, na forma da lei, o financiamento de campanhas por empresas, proibido desde 2015 por decisão do STF. O Movimento de Combate à Corrupção Eleitoral e outras entidades repudiaram. <b>O gancho jurídico.</b> Na ADI 4.650, o STF declarou inconstitucionais as doações de pessoas jurídicas. Agora o Congresso mudou a própria Constituição: o novo § 10 do art. 17 diz que “é permitido, nos termos da lei, o financiamento de campanhas eleitorais por meio de doações de pessoas físicas e jurídicas”. É a chamada reação legislativa: para barrar o novo texto, o Supremo teria, em princípio, de entender que a emenda fere cláusula pétrea (art. 60, § 4º). As condições das doações dependem de lei: enquanto ela não vier, a doação empresarial não está operacional (leitura nossa). <b>Contexto.</b> O Senado tinha condicionado as doações ao gatilho fiscal e limitado o total a 30% do Fundo Eleitoral de 2026; a Câmara retirou as duas travas (Agência Senado). <b>Pra comentar.</b> “Se a Constituição agora diz que pode, o que a lei ainda pode limitar?” E o relógio: lei que altere o processo eleitoral respeita a anterioridade de um ano (art. 16); na nossa leitura, para valer em 2028, teria de estar em vigor antes do início de outubro de 2027.</p>
+    <p class="fonte" style="margin-top:8px"><a href="https://legis.senado.leg.br/norma/44620375/publicacao/44620505">Senado — texto da EC 143</a> · <a href="https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos">Agência Senado</a> · <a href="https://ndmais.com.br/politica/empresas-podem-doar-campanhas-politicos-pec-ajuste-fiscal-promulgada/">ND Mais</a> · <a href="https://bncamazonas.com.br/poder/doacoes/">BNC — nota do MCCE</a></p>
+  </div>
+  <div class="nums"><div>2015<small>STF proíbe</small></div><div>2026<small>emenda autoriza</small></div></div>
+</div>
+
+<section id="movs">
+  <h2 class="sec">Movimentos verificados</h2>
+  <div class="chips" id="chips">
+    <button class="chip on" data-f="all">Todos</button><button class="chip" data-f="alto">Impacto alto</button><button class="chip" data-f="stf">STF</button><button class="chip" data-f="stj">STJ</button><button class="chip" data-f="trib">Tributário</button><button class="chip" data-f="trab">Trabalhista</button><button class="chip" data-f="civil">Civil</button>
+  </div>
+
+  <article class="card stf" id="m1" data-tags="all alto stf trab">
+    <div class="ch"><div class="row"><span class="tag t-stf">STF · ADIs 8.041, 8.042, 8.051 e 8.052</span><span><span class="dot d-alto"></span>Impacto alto</span><span>Movimento 01</span></div><h3>6x1: STF julga a transição no mérito às vésperas da mudança; até a tarde de 14/12, 3 a 0 para manter o dia 16</h3></div>
+    <div class="fato">A EC 141 leva o limite semanal de 44 para 42 horas e garante dois repousos remunerados a partir de quarta, 16/12, sem redução salarial. O julgamento, agora de mérito, corre em sessão extraordinária do Plenário Virtual de 14 a 15/12. Até a tarde de segunda, o relator, Flávio Dino, Alexandre de Moraes e Cármen Lúcia votavam por manter a data (Migalhas, 14/12). O placar é parcial e pode mudar.</div>
+    <div class="acao"><b>↗ O que fazer na carteira</b>Não planeje com adiamento: deixe a jornada de 42h pronta para o dia 16. Sem norma coletiva, a liminar de Dino (e o voto dele no mérito) admite cinco dias de até 8h24, sem adicional, até 15/12/2027; documente a escala e confira o resultado antes de orientar em definitivo, porque o julgamento termina na véspera.</div>
+    <div class="more"><p>O voto do relator, segundo o Migalhas: rejeita o adiamento geral; preserva cláusulas coletivas compatíveis e dá 90 dias para renegociar as contrapartidas, sem alteração unilateral até lá; mantém salários e pisos; para evitar a interrupção de serviços essenciais em caso de impasse, admite regimes compensatórios temporários por portaria conjunta, por até 90 dias; preserva os 180 dias para a Administração analisar pedidos de reequilíbrio de contratos; e remete ao Congresso o tratamento diferenciado de microempresas e empresas de pequeno porte.</p><p>Histórico: em novembro, o referendo da liminar estava em 4 a 0 quando Luiz Fux pediu destaque; ele depois retirou o pedido, o relator converteu o julgamento em mérito e o presidente, Edson Fachin, marcou a retomada (Agência Brasil). A contagem acima é a do mérito. Segundo a Agência Brasil, o governo, por meio da AGU, pediu a derrubada da liminar que admite as 8h24 sem hora extra. As regras das Portarias MTE 2.041 e 2.141 foram tratadas na edição 021.</p></div>
+    <div class="cf"><span class="pill p-wait">⚠ Em julgamento — encerra em 15/12</span><button class="btn" data-more>Entenda os detalhes ▾</button><span class="fonte"><a href="https://www.migalhas.com.br/quentes/470516/carmen-segue-dino-e-stf-tem-3-votos-por-manter-transicao-da-escala-6x1">Migalhas · placar em 14/12</a> · <a href="https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-marca-retomada-de-julgamento-de-acoes-sobre-escala-5x2">Agência Brasil · retomada</a></span></div>
+  </article>
+
+  <article class="card cn" id="m2" data-tags="all alto">
+    <div class="ch"><div class="row"><span class="tag t-cn">Congresso · EC 143/2026</span><span><span class="dot d-alto"></span>Impacto alto</span><span>Movimento 02</span></div><h3>EC 143 muda o pagamento de precatórios e retira da Constituição o Distrito Federal como foro contra a União</h3></div>
+    <div class="fato">Promulgada em 11/12 e publicada em edição extra do DOU de 13/12, em vigor na publicação. Cria um incidente de conformidade no CNJ que pode barrar a apresentação ou suspender o pagamento de precatório; uma câmara de conciliação para precatórios de elevado valor, com deságio mínimo; e compensação para Estados e Municípios credores com dívidas vencidas. No art. 109, § 2º, sai a opção “ou, ainda, no Distrito Federal”.</div>
+    <div class="acao"><b>↗ O que fazer na carteira</b>Mapeie já os precatórios federais apresentados: até 30 dias da publicação (12/01/2027, contagem nossa) a União pode abrir o incidente, com pagamento sobrestado até a conclusão. Reúna título, cálculo e cessões. Em ações novas contra a União, confira o foro: a Constituição deixou de citar o DF, mas o art. 51, parágrafo único, do CPC ainda o menciona, e a compatibilidade está em aberto (leitura nossa). A OAB pediu cautelar ao STF contra as regras de precatórios; não conte com suspensão que ainda não veio.</div>
+    <div class="more"><p>Até o CNJ publicar as diretrizes, a AGU pode propor o incidente quando houver indícios de fraude ou simulação, falta de requisito para a expedição, divergência com o título, erro de cálculo ou atualização, duplicidade, irregularidade na identificação do beneficiário ou da entidade devedora, ou falta da comunicação do art. 100, § 14 (art. 3º, § 2º). Para o art. 3º, a AGU inclui os órgãos de representação das autarquias e fundações federais (§ 3º), o que pode alcançar precatórios contra o INSS (leitura nossa). No caso do art. 3º, o Judiciário tem 60 dias (11/02/2027, contagem nossa) para reapresentar a lista de precatórios.</p><p>Conciliação (art. 100, §§ 5º-D e 5º-E): o valor “elevado” será definido em ato do Executivo; as propostas saem até 1º de março; o procedimento termina em 30 de junho; sem acordo homologado, o precatório vai para a proposta orçamentária do ano seguinte, com pagamento no exercício subsequente. Honorários contratuais destacados só são alcançados se o titular deles aderir.</p><p>Atenção, empresas: se o Banco Central apurar crescimento da dívida bruta em relação ao PIB, o art. 166, § 21, V, veda compensar débitos das contribuições do art. 195 com créditos de outros tributos da Receita, a partir da lei orçamentária de 2027 (exceção: créditos de PIS/Cofins contra a CBS, § 25). Como isso será aplicado ainda depende de ver o orçamento e a regulamentação.</p><p>Foro: como o STF aplica o art. 109, § 2º, também às autarquias federais (Tema 374), a mudança tende a alcançá-las; é leitura nossa. As regras de benefícios e de perícia da emenda estão no Brevis Previdenciário 022.</p></div>
+    <div class="cf"><span class="pill p-ok">✓ Em vigor — OAB contesta as regras de precatórios</span><button class="btn" data-more>Entenda os detalhes ▾</button><span class="fonte"><a href="https://legis.senado.leg.br/norma/44620375/publicacao/44620505">Senado — texto integral</a> · <a href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm">Planalto</a> · <a href="https://www.migalhas.com.br/quentes/470432/ajuste-fiscal-oab-questiona-no-stf-regras-de-precatorios-e-beneficios">Migalhas · ação da OAB</a> · <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm">CPC, art. 51</a></span></div>
+  </article>
+
+  <article class="card leg" id="m3" data-tags="all alto trib">
+    <div class="ch"><div class="row"><span class="tag t-trib">Tributário · PL 6.155/2026</span><span><span class="dot d-alto"></span>Impacto alto</span><span>Movimento 03</span></div><h3>Ajuste fiscal vai à sanção: IR de 5% em LCI, LCA e afins, CSLL maior para bancos, Cide-Digital e Imposto Seletivo</h3></div>
+    <div class="fato">O Senado e a Câmara concluíram a votação em 10/12 (na Câmara, já na virada para o dia 11, segundo o Migalhas), e o projeto foi remetido à sanção. Ainda não é lei: não localizamos sanção até a apuração, em 14/12, e pode haver vetos.</div>
+    <div class="acao warn"><b>⚠ O que fazer na carteira</b>Revise o planejamento patrimonial que conta com a isenção: o texto aprovado preserva os títulos emitidos e integralizados até 31/12/2026, inclusive se negociados depois no mercado secundário. Acompanhe a sanção e os vetos antes de redesenhar a carteira do cliente.</div>
+    <div class="more"><p>Pelo texto aprovado (Agência Senado): IR na fonte de 5% sobre rendimentos de pessoa física em LCI, CRI, LCA, CRA e LIG (siglas do art. 36 do texto aprovado pela Câmara em 9/12; o noticiário das Casas grafa “RCA e RCI”), e a mesma cobrança sobre rendimentos de FIIs e Fiagros decorrentes dessas aplicações; Cide-Digital de 5% sobre a receita bruta de serviços digitais de grandes empresas (receita global a partir de 750 milhões de euros e, no Brasil, a partir de R$ 100 milhões); CSLL dos bancos de 20% para 25% a partir de abril de 2027, mês em que também começa a Cide-Digital; retenção da Receita sobre o que se recolhe ao Sistema S de 3,5% para 7%.</p><p>O projeto incorporou o conteúdo da MP 1.399/2026, do Imposto Seletivo: veículos, aeronaves, embarcações, produtos fumígenos, bebidas alcoólicas e açucaradas e concursos de prognósticos.</p></div>
+    <div class="cf"><span class="pill p-wait">⚠ Aprovado no Congresso — aguarda sanção</span><button class="btn" data-more>Entenda os detalhes ▾</button><span class="fonte"><a href="https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao">Agência Senado</a> · <a href="https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d2eabf23-ac8b-417f-b133-052ed14b787b">Texto da Câmara de 9/12</a> · <a href="https://www.migalhas.com.br/quentes/470314/vai-a-sancao-pl-que-taxa-big-techs-e-aumenta-tributos-sobre-bancos">Migalhas</a></span></div>
+  </article>
+
+  <article class="card leg" id="m4" data-tags="all alto trib">
+    <div class="ch"><div class="row"><span class="tag t-trib">Reforma tributária · Resolução SF 61/2026</span><span><span class="dot d-alto"></span>Impacto alto</span><span>Movimento 04</span></div><h3>Senado fixa a alíquota de referência da CBS em 10,5% para 2027, abaixo dos 11,3% calculados pelo TCU</h3></div>
+    <div class="fato">A resolução foi aprovada em 9/12, assinada em 10/12 e publicada no DOU de 11/12, em vigor na publicação. Fixa também redutor de 39,7% nas compras da administração direta, autarquias e fundações (CBS de cerca de 6,3% nessas operações). É alíquota de referência: vale se a lei que fixar a CBS de 2027 não dispuser de outro modo.</div>
+    <div class="acao"><b>↗ O que fazer na carteira</b>Refaça as simulações de preço e contrato de 2027 com 10,5% como referência, lembrando que regimes diferenciados mudam a alíquota efetiva. Acompanhe a ação da CNS no STF antes de contar com qualquer adiamento.</div>
+    <div class="more"><p>A diferença para o cálculo do TCU veio de dois parâmetros do relator, Eduardo Braga: hiato de conformidade de 12,5% (o TCU usou 15,9%) e ano-base de 2024, sem 2023. Segundo Braga, a alíquota efetiva média deve ficar perto de 7,1% (Portal da Reforma Tributária).</p><p>A Confederação Nacional de Serviços ajuizou ADI com pedido cautelar para que a CBS só seja cobrada 90 dias depois do ato que definir a alíquota efetiva; a ação foi distribuída ao ministro Dias Toffoli (Migalhas). Não há decisão.</p><p>A resolução não foi lida por nós no DOU: os números vêm do Portal da Reforma Tributária.</p></div>
+    <div class="cf"><span class="pill p-ok">✓ Publicada — ADI pede noventena</span><button class="btn" data-more>Entenda os detalhes ▾</button><span class="fonte"><a href="https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/resolucao-senado-fixa-cbs-105-redutor-397-compras-publicas/">Portal da Reforma Tributária</a> · <a href="https://www.migalhas.com.br/quentes/470423/cns-pede-ao-stf-adiamento-da-cobranca-da-cbs-em-respeito-a-noventena">Migalhas · ação da CNS</a></span></div>
+  </article>
+
+  <article class="card stj" id="m5" data-tags="all stj trib">
+    <div class="ch"><div class="row"><span class="tag t-stj">STJ · Tema 1.362</span><span><span class="dot d-medio"></span>Impacto médio</span><span>Movimento 05</span></div><h3>STJ define quando tributar o crédito ilíquido ganho na Justiça: no deferimento da habilitação pela Receita</h3></div>
+    <div class="fato">1ª Seção, 9/12 (REsps 2.153.492, 2.153.547, 2.153.817 e 2.172.434, relator Teodoro Silva Santos). Em repetição de indébito ou reconhecimento do direito à compensação com valor não definido na decisão, IRPJ e CSLL incidem com o deferimento da habilitação, e não só na homologação da compensação. A tese aguarda a publicação do acórdão.</div>
+    <div class="acao warn"><b>⚠ O que fazer na carteira</b>Levante os créditos habilitados ou em habilitação (por exemplo, os da exclusão do ICMS do PIS/Cofins) e alinhe com a contabilidade o momento da tributação e o caixa. Aguarde o acórdão para fechar a redação da tese, os efeitos sobre períodos passados e eventual modulação.</div>
+    <div class="more"><p>O relator afastou o trânsito em julgado, a primeira declaração de compensação e a homologação como marcos. Para ele, a fiscalização posterior ou a glosa parcial não desfazem a disponibilidade já adquirida (Migalhas).</p><p>Segundo a página do tema, há suspensão dos recursos especiais e agravos em recurso especial, na segunda instância ou no STJ, que tratem da questão.</p></div>
+    <div class="cf"><span class="pill p-wait">⚠ Julgado — acórdão a publicar</span><button class="btn" data-more>Entenda os detalhes ▾</button><span class="fonte"><a href="https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&amp;tipo_pesquisa=T&amp;cod_tema_inicial=1362&amp;cod_tema_final=1362">STJ · Tema 1.362</a> · <a href="https://www.migalhas.com.br/quentes/470209/irpj-e-csll-incidem-apos-habilitacao-de-credito-tributario-decide-stj">Migalhas</a></span></div>
+  </article>
+
+  <article class="card leg" id="m6" data-tags="all civil">
+    <div class="ch"><div class="row"><span class="tag t-leg">Lei 15.579/2026</span><span><span class="dot d-medio"></span>Impacto médio</span><span>Movimento 06</span></div><h3>Sancionada a lei que dá 20 anos, contados dos 18, para a vítima de crime sexual na infância ou adolescência pedir reparação civil</h3></div>
+    <div class="fato">A Lei 15.579, de 9/12, publicada no DOU de 10/12 e em vigor na publicação, acrescenta o § 6º ao art. 206 do Código Civil: o prazo é de 20 anos para a reparação civil de vítimas de crimes contra a dignidade sexual quando crianças ou adolescentes, a contar de quando a vítima completar 18. Era o PL 4.186/2021, que a edição 020 acompanhava.</div>
+    <div class="acao"><b>↗ O que fazer na carteira</b>Revise o cálculo de prazo em casos de vítimas (e de réus). A lei não traz regra de transição: não presuma que ela reabre pretensões já prescritas; analise o direito intertemporal caso a caso.</div>
+    <div class="more"><p>A regra alcança os crimes contra a dignidade sexual previstos no Código Penal, no ECA ou em legislação especial. A lei tem só dois artigos, e a página do Planalto não registra veto.</p></div>
+    <div class="cf"><span class="pill p-ok">✓ Lei publicada</span><button class="btn" data-more>Entenda os detalhes ▾</button><span class="fonte"><a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15579.htm">Planalto — Lei 15.579</a> · <a href="https://www.rotajuridica.com.br/nova-lei-fixa-prazo-maior-para-pedido-de-reparacao-por-crime-sexual-contra-criancas-e-adolescentes/">Rota Jurídica</a></span></div>
+  </article>
+
+</section>
+
+<section id="radar">
+  <h2 class="sec">Radar de tribunais</h2>
+  <div class="radar">
+    <div class="rd"><span class="tag t-stf">STF</span><h4>Dosimetria: julgamento termina em 15/12</h4>Maioria pela constitucionalidade da Lei 15.402/2026 formada em 6/12 (ver edição 021). Sem proclamação na apuração. <a href="https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-favor-da-lei-da-dosimetria">Agência Brasil</a>.</div>
+    <div class="rd"><span class="tag t-stf">STF</span><h4>Liberdade de imprensa: Rcl 78.354 concluída em 6 a 3</h4>Em 10/12 o Plenário cassou a condenação de uma emissora do Paraná e mandou o TJPR julgar de novo (relator Fachin; vencidos Moraes, Fux e Toffoli). Fecha o placar parcial da edição 020. <a href="https://www.migalhas.com.br/quentes/470254/stf-cassa-condenacao-de-emissora-por-reportagem-sobre-prisao-de-pm">Migalhas</a>.</div>
+    <div class="rd"><span class="tag t-stf">STF</span><h4>HIV, por si só, não gera reforma militar (Tema 1.310)</h4>Em 10/12, por unanimidade (relator Moraes), o STF exigiu incapacidade definitiva homologada por junta superior de saúde, nas regras anteriores à Lei 13.954/2019. Afasta o entendimento do Tema 1.088 do STJ. <a href="https://www.migalhas.com.br/quentes/470257/reforma-de-militar-com-hiv-exige-prova-de-incapacidade-decide-stf">Migalhas</a>.</div>
+    <div class="rd"><span class="tag t-stj">STJ</span><h4>Contrato bancário: agência indicada no contrato define o foro</h4>2ª Seção, relatora Nancy Andrighi (CC 223.400, entre outros): julgado em 8/10 e divulgado agora, por isso fica no radar. O foro da agência prevalece quando o contrato indica o local da contratação; sem essa indicação nem outro vínculo com agência, vale o da sede. O consumidor pode continuar a ajuizar no próprio domicílio. <a href="https://www.migalhas.com.br/quentes/470243/stj-local-da-agencia-de-contratacao-orienta-foro-de-acao-contra-banco">Migalhas</a>.</div>
+    <div class="rd"><span class="tag t-stj">STJ</span><h4>Odontologia com cirurgia pode ter presunção reduzida (Tema 1.427)</h4>1ª Seção, 9/12: tratada como serviço hospitalar para IRPJ e CSLL no lucro presumido, desde que a prestadora seja sociedade empresária e atenda às normas da Anvisa. Acórdão a publicar. <a href="https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&amp;tipo_pesquisa=T&amp;cod_tema_inicial=1427&amp;cod_tema_final=1427">STJ</a> · <a href="https://www.migalhas.com.br/quentes/470205/stj-reduz-tributacao-de-cirurgias-odontologicas">Migalhas</a>.</div>
+    <div class="rd"><span class="tag t-stj">STJ</span><h4>Airbnb em condomínio fica para 2027 (Tema 1.443)</h4>O julgamento pautado para 9/12 foi adiado, sem nova data. <a href="https://www.migalhas.com.br/quentes/470200/2-secao-do-stj-adia-para-2027-julgamento-sobre-airbnb-em-condominios">Migalhas</a>.</div>
+    <div class="rd"><span class="tag t-trib">Receita</span><h4>Saldos de PIS/Cofins poderão abater a CBS</h4>A IN RFB 2.355, assinada em 4/12 e publicada em edição extra do DOU de 11/12, cria o Pedido de Utilização de Créditos para saldos credores existentes em 31/12/2026 (LC 214, art. 378). <a href="https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs">Receita Federal</a> · <a href="https://atlaspublico.com.br/noticias/receita-federal-cria-pedido-para-usar-creditos-de-pis-e-110214">Atlas Público (data no DOU)</a>.</div>
+    <div class="rd"><span class="tag t-tst">TST</span><h4>Reclamação exige esgotar os recursos</h4>O Pleno decidiu em 14/12, por maioria quanto à fundamentação, que a reclamação para garantir precedente vinculante da Corte exige o esgotamento das vias recursais. Fonte única por ora. <a href="https://www.migalhas.com.br/quentes/470539/tst-exige-esgotamento-da-via-recursal-para-reclamacao-constitucional">Migalhas</a>.</div>
+    <div class="rd"><span class="tag t-stf">STF</span><h4>Última semana presencial (16 a 18/12)</h4>Na pauta: embargos sobre o art. 19 do Marco Civil, restrições à esterilização voluntária e normas de licenciamento ambiental do Ceará. <a href="https://www.migalhas.com.br/quentes/470379/stf-tem-esterilizacao-big-techs-na-ultima-pauta-presencial-do-ano">Migalhas</a>.</div>
+    <div class="rd"><span class="tag t-cn">Remissão</span><h4>Previdenciário 022</h4>EC 143: benefício pago a partir do requerimento, perícia judicial, documento novo e BPC; STJ Tema 1.341 (pensão por morte); perícia em casa. Veja o Brevis Previdenciário nº 022.</div>
+    <div class="rd full"><span class="tag t-cn">Curadoria</span><h4>O que deixamos de fora</h4>Decisão da 3ª Turma do TST sobre prorrogação de jornada insalubre por norma coletiva (não confirmamos a data da sessão nem o número do processo); STJ sobre intimação de devedor de alimentos só por WhatsApp (entendimento que o tribunal já tinha noticiado em janeiro); portarias da Receita publicadas antes do período; número e relator da ação da OAB contra a EC 143 (não localizados).</div>
+  </div>
+</section>
+
+<section id="acao">
+  <h2 class="sec">Painel de ação — tudo que você precisa fazer, por movimento</h2>
+  <div class="tabs" id="tabs">
+    <button class="tab on" data-p="p1">✅ Passo a passo</button><button class="tab" data-p="p2">👥 Clientes para mapear</button><button class="tab" data-p="p3">⚠ Cuidados</button><button class="tab" data-p="p4">📚 Fontes</button>
+  </div>
+  <div class="panel on" id="p1">
+    <div class="prog" id="prog">0 de 6 feitos</div>
+    <label class="chk"><input type="checkbox"><span>Deixar as escalas de 42h prontas para 16/12 e conferir o resultado do STF na noite de 15/12.</span><a class="ref" href="#m1">Mov. 01 ↑</a></label>
+    <label class="chk"><input type="checkbox"><span>Listar precatórios federais já apresentados e organizar os documentos antes de 12/01/2027 (contagem nossa).</span><a class="ref" href="#m2">Mov. 02 ↑</a></label>
+    <label class="chk"><input type="checkbox"><span>Acompanhar a sanção do PL 6.155 e rever planejamentos apoiados na isenção de LCI, LCA e afins.</span><a class="ref" href="#m3">Mov. 03 ↑</a></label>
+    <label class="chk"><input type="checkbox"><span>Atualizar simulações de 2027 com CBS de referência de 10,5% e acompanhar a ADI da CNS.</span><a class="ref" href="#m4">Mov. 04 ↑</a></label>
+    <label class="chk"><input type="checkbox"><span>Levantar créditos habilitados ou em habilitação e combinar com a contabilidade o efeito do Tema 1.362.</span><a class="ref" href="#m5">Mov. 05 ↑</a></label>
+    <label class="chk"><input type="checkbox"><span>Recalcular prazos em casos de reparação por crime sexual sofrido na infância ou adolescência.</span><a class="ref" href="#m6">Mov. 06 ↑</a></label>
+  </div>
+  <div class="panel" id="p2">
+    <div class="chk"><span><b>Empresas com escala 6x1</b> — comércio, saúde, serviços, transporte e terceirizados.</span><a class="ref" href="#m1">Mov. 01</a></div>
+    <div class="chk"><span><b>Credores de precatório federal</b> — e Estados ou Municípios credores com dívidas vencidas; autores de ações contra a União que pensavam em ajuizar no DF.</span><a class="ref" href="#m2">Mov. 02</a></div>
+    <div class="chk"><span><b>Pessoas físicas com LCI, CRI, LCA, CRA e LIG</b> — gestores de FIIs e Fiagros que aplicam nesses títulos, bancos e empresas de serviços digitais de grande porte.</span><a class="ref" href="#m3">Mov. 03</a></div>
+    <div class="chk"><span><b>Empresas em precificação de 2027</b> — e fornecedores do poder público (redutor nas compras públicas).</span><a class="ref" href="#m4">Mov. 04</a></div>
+    <div class="chk"><span><b>Empresas com indébito reconhecido na Justiça</b> — e valor ainda a apurar na Receita.</span><a class="ref" href="#m5">Mov. 05</a></div>
+    <div class="chk"><span><b>Vítimas e acusados em casos de violência sexual na infância ou adolescência</b> — e instituições que possam responder civilmente.</span><a class="ref" href="#m6">Mov. 06</a></div>
+  </div>
+  <div class="panel" id="p3">
+    <div class="chk"><span><b>6x1:</b> placar parcial (3 a 0 na tarde de 14/12, por fonte jornalística); sem acórdão; o voto pode mudar.</span><a class="ref" href="#m1">Mov. 01</a></div>
+    <div class="chk"><span><b>EC 143:</b> o incidente do art. 3º já pode ser proposto; o regime permanente (§ 5º-A) e a câmara de conciliação dependem de atos e de regulamentação; a OAB pede cautelar no STF, sem decisão; o CPC ainda cita o DF como foro; as datas de 30 e 60 dias são contagem nossa.</span><a class="ref" href="#m2">Mov. 02</a></div>
+    <div class="chk"><span><b>PL 6.155:</b> ainda sem sanção; não trate como regra vigente.</span><a class="ref" href="#m3">Mov. 03</a></div>
+    <div class="chk"><span><b>CBS:</b> números lidos em fonte jornalística especializada, não no DOU; a ADI da CNS não foi julgada.</span><a class="ref" href="#m4">Mov. 04</a></div>
+    <div class="chk"><span><b>Tema 1.362:</b> tese sem acórdão; não sabemos se haverá modulação.</span><a class="ref" href="#m5">Mov. 05</a></div>
+    <div class="chk"><span><b>Lei 15.579:</b> sem regra de transição: a aplicação a fatos antigos está em aberto.</span><a class="ref" href="#m6">Mov. 06</a></div>
+  </div>
+  <div class="panel" id="p4">
+    <div class="src"><b>01</b><span><a href="https://www.migalhas.com.br/quentes/470516/carmen-segue-dino-e-stf-tem-3-votos-por-manter-transicao-da-escala-6x1">Migalhas · placar em 14/12</a> · <a href="https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-marca-retomada-de-julgamento-de-acoes-sobre-escala-5x2">Agência Brasil · retomada</a></span></div>
+    <div class="src"><b>02</b><span><a href="https://legis.senado.leg.br/norma/44620375/publicacao/44620505">Senado — texto integral</a> · <a href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm">Planalto</a> · <a href="https://www.migalhas.com.br/quentes/470432/ajuste-fiscal-oab-questiona-no-stf-regras-de-precatorios-e-beneficios">Migalhas · ação da OAB</a> · <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm">CPC, art. 51</a></span></div>
+    <div class="src"><b>03</b><span><a href="https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao">Agência Senado</a> · <a href="https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d2eabf23-ac8b-417f-b133-052ed14b787b">Texto da Câmara de 9/12</a> · <a href="https://www.migalhas.com.br/quentes/470314/vai-a-sancao-pl-que-taxa-big-techs-e-aumenta-tributos-sobre-bancos">Migalhas</a></span></div>
+    <div class="src"><b>04</b><span><a href="https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/resolucao-senado-fixa-cbs-105-redutor-397-compras-publicas/">Portal da Reforma Tributária</a> · <a href="https://www.migalhas.com.br/quentes/470423/cns-pede-ao-stf-adiamento-da-cobranca-da-cbs-em-respeito-a-noventena">Migalhas · ação da CNS</a></span></div>
+    <div class="src"><b>05</b><span><a href="https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&amp;tipo_pesquisa=T&amp;cod_tema_inicial=1362&amp;cod_tema_final=1362">STJ · Tema 1.362</a> · <a href="https://www.migalhas.com.br/quentes/470209/irpj-e-csll-incidem-apos-habilitacao-de-credito-tributario-decide-stj">Migalhas</a></span></div>
+    <div class="src"><b>06</b><span><a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15579.htm">Planalto — Lei 15.579</a> · <a href="https://www.rotajuridica.com.br/nova-lei-fixa-prazo-maior-para-pedido-de-reparacao-por-crime-sexual-contra-criancas-e-adolescentes/">Rota Jurídica</a></span></div>
+    <div class="src"><b>07</b><span>Assunto do momento: <a href="https://legis.senado.leg.br/norma/44620375/publicacao/44620505">Senado — texto da EC 143</a> · <a href="https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos">Agência Senado</a> · <a href="https://ndmais.com.br/politica/empresas-podem-doar-campanhas-politicos-pec-ajuste-fiscal-promulgada/">ND Mais</a> · <a href="https://bncamazonas.com.br/poder/doacoes/">BNC — nota do MCCE</a></span></div>
+    <div class="src"><b>08</b><span>Radar: <a href="https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-favor-da-lei-da-dosimetria">Agência Brasil</a> · <a href="https://www.migalhas.com.br/quentes/470254/stf-cassa-condenacao-de-emissora-por-reportagem-sobre-prisao-de-pm">Migalhas</a> · <a href="https://www.migalhas.com.br/quentes/470257/reforma-de-militar-com-hiv-exige-prova-de-incapacidade-decide-stf">Migalhas</a> · <a href="https://www.migalhas.com.br/quentes/470243/stj-local-da-agencia-de-contratacao-orienta-foro-de-acao-contra-banco">Migalhas</a> · <a href="https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&amp;tipo_pesquisa=T&amp;cod_tema_inicial=1427&amp;cod_tema_final=1427">STJ</a> · <a href="https://www.migalhas.com.br/quentes/470205/stj-reduz-tributacao-de-cirurgias-odontologicas">Migalhas</a> · <a href="https://www.migalhas.com.br/quentes/470200/2-secao-do-stj-adia-para-2027-julgamento-sobre-airbnb-em-condominios">Migalhas</a> · <a href="https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs">Receita Federal</a> · <a href="https://atlaspublico.com.br/noticias/receita-federal-cria-pedido-para-usar-creditos-de-pis-e-110214">Atlas Público (data no DOU)</a> · <a href="https://www.migalhas.com.br/quentes/470539/tst-exige-esgotamento-da-via-recursal-para-reclamacao-constitucional">Migalhas</a> · <a href="https://www.migalhas.com.br/quentes/470379/stf-tem-esterilizacao-big-techs-na-ultima-pauta-presencial-do-ano">Migalhas</a></span></div>
+    <div class="src"><b>✓</b><span><b>Verificação:</b> em 14/12/2026, conferência própria nas fontes, revisor independente (Claude) com contexto limpo e auditoria externa no ChatGPT e no Gemini. Cada apontamento foi reconferido na fonte antes de qualquer correção; as ressalvas estão nos cartões.</span></div>
+  </div>
+</section>
+
+<section id="curio">
+  <div class="curio"><div class="k">💡 Curiosidade jurídica</div>A EC 143 saiu em edição extra do Diário Oficial de 13/12, um domingo. Como vale desde a publicação, o prazo de 30 dias para a União abrir o incidente sobre precatórios já apresentados começou a correr antes de o expediente da semana abrir.</div>
+</section>
+
+<footer><b>Brevis Semanal</b>Edição nº 022 · 14 de dezembro de 2026 · Curadoria Jean Barbosa<br>Briefing informativo; não constitui opinião legal. Verifique as fontes antes de aplicar qualquer tese.</footer>
+</div>
+<script>
+document.querySelectorAll('[data-more]').forEach(function(b){b.addEventListener('click',function(){var c=b.closest('.card');c.classList.toggle('open');b.textContent=c.classList.contains('open')?'Recolher ▴':'Entenda os detalhes ▾'})});
+document.getElementById('chips').addEventListener('click',function(e){var f=e.target.getAttribute('data-f');if(!f)return;document.querySelectorAll('.chip').forEach(function(c){c.classList.toggle('on',c===e.target)});document.querySelectorAll('.card').forEach(function(c){c.classList.toggle('hide',c.getAttribute('data-tags').split(' ').indexOf(f)<0)})});
+document.getElementById('tabs').addEventListener('click',function(e){var p=e.target.getAttribute('data-p');if(!p)return;document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('on',t===e.target)});document.querySelectorAll('.panel').forEach(function(x){x.classList.toggle('on',x.id===p)})});
+var TOT=document.querySelectorAll('#p1 input').length;
+document.querySelectorAll('#p1 input').forEach(function(i){i.addEventListener('change',function(){i.closest('.chk').classList.toggle('done',i.checked);var n=document.querySelectorAll('#p1 input:checked').length;document.getElementById('prog').textContent=n+' de '+TOT+' feitos'})});
+</script>
+</body>
+</html>

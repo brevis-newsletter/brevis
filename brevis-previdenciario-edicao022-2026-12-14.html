@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Brevis Previdenciário — Edição nº 022 · 14 de dezembro de 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--azul-escuro:#0D1F3C;--azul-meio:#1A3A6B;--azul-claro:#2B5797;--dourado:#C9A84C;--dourado-claro:#E8CC7A;--branco:#FAFAF8;--cinza-claro:#F0EDE6;--texto:#3A3A3A;--sub:#777;--alerta:#A8230E;--alerta-claro:#FDF0EE;--verde:#1A5E3A;--verde-claro:#EAF5EE;--ambar:#B45309;--ambar-claro:#FFF3E0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#0A1826;font-family:'DM Sans',sans-serif;color:var(--texto);-webkit-font-smoothing:antialiased}
+.wrap{max-width:880px;margin:0 auto;background:var(--branco);min-height:100vh;box-shadow:0 0 80px rgba(0,0,0,.5)}
+.mono{font-family:'DM Mono',monospace}
+/* topo compacto */
+.top{background:var(--azul-escuro);padding:26px 32px 22px;color:var(--branco);position:relative;overflow:hidden}
+.top:after{content:'';position:absolute;right:-50px;top:-50px;width:200px;height:200px;border:1px solid rgba(201,168,76,.2);border-radius:50%}
+.eyebrow{font:500 9px 'DM Mono',monospace;letter-spacing:3px;text-transform:uppercase;color:var(--dourado);opacity:.85}
+.top h1{font:900 32px 'Playfair Display',serif;letter-spacing:-.6px;margin:8px 0 4px}
+.top h1 span{color:var(--dourado)}
+.meta{display:flex;gap:22px;flex-wrap:wrap;font-size:12px;color:rgba(250,250,248,.7);margin-top:10px}
+.meta b{color:var(--dourado-claro);font:500 9px 'DM Mono',monospace;letter-spacing:1.5px;text-transform:uppercase;display:block;opacity:.8}
+/* nav fixa */
+.nav{position:sticky;top:0;z-index:20;background:var(--azul-meio);display:flex;gap:2px;padding:8px 20px;overflow-x:auto;border-bottom:2px solid var(--dourado)}
+.nav a{font:500 10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase;color:rgba(232,204,122,.75);text-decoration:none;padding:7px 12px;border-radius:4px;white-space:nowrap}
+.nav a:hover,.nav a.on{background:rgba(201,168,76,.18);color:var(--dourado-claro)}
+section{padding:28px 32px;scroll-margin-top:50px}
+h2.sec{font:700 11px 'DM Mono',monospace;letter-spacing:2.5px;text-transform:uppercase;color:var(--azul-claro);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+h2.sec:after{content:'';flex:1;height:1px;background:linear-gradient(to right,var(--dourado),transparent);opacity:.4}
+/* 30 segundos */
+.quick{background:var(--azul-escuro);color:var(--branco);border-radius:10px;padding:6px 0;margin:22px 32px 0}
+.quick h3{font:500 10px 'DM Mono',monospace;letter-spacing:2.5px;text-transform:uppercase;color:var(--dourado);padding:14px 20px 8px}
+.q{display:flex;gap:12px;align-items:flex-start;padding:11px 20px;border-top:1px solid rgba(201,168,76,.13);text-decoration:none;color:inherit;cursor:pointer}
+.q:hover{background:rgba(201,168,76,.08)}
+.q .n{font:500 11px 'DM Mono',monospace;color:var(--dourado);width:20px;padding-top:2px}
+.q .t{flex:1;font-size:14px;line-height:1.4}
+.q .t small{display:block;color:rgba(250,250,248,.5);font-size:11.5px;margin-top:2px}
+.tag{font:500 9px 'DM Mono',monospace;letter-spacing:1px;text-transform:uppercase;padding:3px 8px;border-radius:12px;white-space:nowrap}
+.t-stf{background:#F5E8C0;color:#8B5E00}.t-inss{background:#FDE0DA;color:#A8230E}.t-tnu{background:#DCE8F7;color:#2B5797}.t-cjf{background:#D9E2F7;color:#1A3A8B}.t-cn{background:#D9E6F3;color:#1A3A6B}.t-stj{background:#E8DBF0;color:#5A2E7A}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:6px}
+.d-alto{background:#1A5E3A}.d-medio{background:#C9A84C}
+/* em alta */
+.hot{margin:18px 32px 0;border:1px solid var(--dourado);border-left:5px solid var(--dourado);background:linear-gradient(135deg,#FFFBEE,#fff);border-radius:8px;padding:18px 20px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center}
+.hot .k{font:500 9px 'DM Mono',monospace;letter-spacing:2.5px;text-transform:uppercase;color:var(--ambar)}
+.hot h3{font:700 19px 'Playfair Display',serif;color:var(--azul-escuro);line-height:1.25;margin:6px 0}
+.hot p{font-size:13px;line-height:1.6}
+.hot .nums{display:flex;flex-direction:column;gap:6px;text-align:center}
+.hot .nums div{background:var(--azul-escuro);color:var(--dourado-claro);border-radius:8px;padding:8px 14px;font:700 20px 'Playfair Display',serif}
+.hot .nums small{display:block;font:400 8.5px 'DM Mono',monospace;letter-spacing:1px;color:rgba(250,250,248,.6);text-transform:uppercase}
+@media(max-width:640px){.hot{grid-template-columns:1fr}.hot .nums{flex-direction:row;justify-content:center}}
+/* filtros */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip{border:1px solid #D8D2C2;background:#fff;border-radius:20px;padding:6px 14px;font:500 11px 'DM Sans',sans-serif;cursor:pointer;color:var(--texto)}
+.chip.on{background:var(--azul-meio);color:var(--dourado-claro);border-color:var(--azul-meio)}
+/* cards */
+.card{border:1px solid #DDD7C8;border-radius:12px;margin-bottom:34px;background:#fff;overflow:hidden;border-left:6px solid var(--azul-claro);box-shadow:0 8px 22px rgba(13,31,60,.12)}
+.card.stf{border-left-color:var(--dourado)}.card.inss{border-left-color:#D9634A}.card.cjf{border-left-color:#4D6FC9}.card.tnu{border-left-color:#6C97C9}.card.stj{border-left-color:#8B5EA8}.card.cn{border-left-color:#6C97C9}
+.card.hide{display:none}
+.ch{padding:16px 18px 12px;background:#FAF8F2;border-bottom:1px solid #EEE9DC}
+.ch .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px;font:500 9px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase;color:var(--sub)}
+.ch h3{font:700 17px 'Playfair Display',serif;color:var(--azul-escuro);line-height:1.3}
+.fato{padding:14px 18px 4px;font-size:13.5px;line-height:1.6}
+.acao{margin:10px 18px;background:var(--verde-claro);border-left:3px solid var(--verde);border-radius:6px;padding:10px 14px;font-size:13px;line-height:1.55}
+.acao b{display:block;font:500 9px 'DM Mono',monospace;letter-spacing:2px;text-transform:uppercase;color:var(--verde);margin-bottom:3px}
+.acao.warn{background:var(--ambar-claro);border-color:var(--ambar)}.acao.warn b{color:var(--ambar)}
+.more{display:none;padding:2px 18px 14px;font-size:13px;line-height:1.7;color:#4a4a4a}
+.more p{margin-bottom:10px}
+.card.open .more{display:block}
+.cf{display:flex;justify-content:space-between;align-items:center;padding:10px 18px;border-top:1px solid #EFEBE0;background:#FBFAF6;gap:10px;flex-wrap:wrap}
+.pill{font:500 9px 'DM Mono',monospace;letter-spacing:1px;text-transform:uppercase;padding:3px 10px;border-radius:12px}
+.p-ok{background:var(--verde-claro);color:var(--verde)}.p-wait{background:var(--ambar-claro);color:var(--ambar)}
+.btn{border:0;background:none;color:var(--azul-claro);font:600 12px 'DM Sans',sans-serif;cursor:pointer;padding:4px 0}
+.btn:hover{color:var(--azul-escuro)}
+.fonte{font-size:11px;color:var(--sub)}
+.fonte a{color:var(--azul-claro)}
+/* radar */
+.radar{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:640px){.radar{grid-template-columns:1fr}}
+.rd{border:1px solid #E4DFD2;border-radius:10px;padding:14px 16px;background:#fff;font-size:12.5px;line-height:1.55}
+.rd .tag{margin-bottom:8px;display:inline-block}
+.rd h4{font:700 14px 'Playfair Display',serif;color:var(--azul-escuro);line-height:1.3;margin-bottom:6px}
+.rd.full{grid-column:1/-1}
+/* painel de acao */
+.tabs{display:flex;gap:4px;border-bottom:2px solid #E4DFD2;margin-bottom:16px;overflow-x:auto}
+.tab{background:none;border:0;padding:11px 16px;font:600 12.5px 'DM Sans',sans-serif;color:var(--sub);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap}
+.tab.on{color:var(--azul-escuro);border-bottom-color:var(--dourado)}
+.panel{display:none}.panel.on{display:block}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid #E4DFD2;border-radius:8px;margin-bottom:8px;background:#fff;font-size:13px;line-height:1.55}
+.chk input{margin-top:4px;accent-color:var(--azul-meio);width:16px;height:16px;flex-shrink:0}
+.chk.done{opacity:.5;text-decoration:line-through}
+.chk .ref{font:500 9px 'DM Mono',monospace;color:var(--azul-claro);text-decoration:none;white-space:nowrap;margin-left:auto;padding-left:8px}
+.prog{font:500 11px 'DM Mono',monospace;color:var(--sub);margin-bottom:10px}
+.src{display:flex;gap:10px;font-size:12.5px;line-height:1.5;padding:9px 0;border-bottom:1px solid #EFEBE0}
+.src b{font:500 10px 'DM Mono',monospace;color:var(--dourado);min-width:22px}
+.src a{color:var(--azul-claro);text-decoration:none;font-weight:500}
+.curio{background:var(--azul-escuro);color:var(--branco);border-radius:10px;padding:20px 22px;font-size:13.5px;line-height:1.7}
+.curio .k{font:500 9px 'DM Mono',monospace;letter-spacing:2.5px;text-transform:uppercase;color:var(--dourado);margin-bottom:8px}
+footer{background:var(--azul-escuro);color:rgba(250,250,248,.5);text-align:center;padding:24px;font-size:11px;line-height:1.7}
+footer b{display:block;font:900 18px 'Playfair Display',serif;color:var(--branco);margin-bottom:4px}
+.proto{background:#1A3A6B;color:#E8CC7A;font:500 10px 'DM Mono',monospace;letter-spacing:1.5px;text-align:left;padding:10px 32px}
+
+.t-mte{background:#E3F0E8;color:#1a5e3a}.t-leg{background:#E8F5EE;color:#1a6b42}.t-pen{background:#E6E3F5;color:#3b2f8a}.t-ag{background:#F0E9D8;color:#6b4f12}
+.card.mte{border-left-color:#1a6b42}.card.leg{border-left-color:#1a6b42}.card.pen{border-left-color:#5b4fc9}
+</style></head>
+<body>
+<div class="wrap">
+<div class="proto"><a href="index.html" style="color:inherit;text-decoration:none">← VOLTAR PARA O ARQUIVO DE EDIÇÕES</a></div>
+<div class="top">
+  <div class="eyebrow">Brevis · Vertical Previdenciária · Curadoria Jean Barbosa</div>
+  <h1>Brevis <span>Previdenciário</span></h1>
+  <div class="meta"><div><b>Data</b>14 de dezembro de 2026</div><div><b>Edição</b>022</div><div><b>Período</b>08/12 a 14/12</div><div><b>Leitura</b>2 min (resumo) · 8 min (completa)</div></div>
+</div>
+<nav class="nav" id="nav">
+  <a href="#resumo" class="on">Resumo</a><a href="#movs">Movimentos</a><a href="#radar">Radar</a><a href="#acao">Painel de ação</a><a href="#curio">Curiosidade</a>
+</nav>
+
+<div class="quick" id="resumo">
+  <h3>Em 30 segundos — toque para ir ao detalhe</h3>
+  <a class="q" href="#m1"><span class="n">01</span><span class="t"><span class="dot d-alto"></span>EC 143: benefício é pago a partir do requerimento, e documento novo em juízo suspende o processo<small>Art. 195, §§ 21 e 24 · em vigor desde 13/12 · sem regra de transição</small></span><span class="tag t-cn">Emenda</span></a>
+  <a class="q" href="#m2"><span class="n">02</span><span class="t"><span class="dot d-alto"></span>EC 143: perícia judicial com os mesmos critérios do INSS; afastar o laudo exige razão técnica<small>Art. 195, §§ 22 e 23 · o § 22 remete à lei</small></span><span class="tag t-cn">Emenda</span></a>
+  <a class="q" href="#m3"><span class="n">03</span><span class="t"><span class="dot d-alto"></span>EC 143: BPC só deduz o que a lei prever, revisão vira programa permanente e a Constituição deixa de citar o DF como foro<small>§ 20, art. 164-C, § 25 e art. 109, § 2º · OAB contesta BPC, revisão e § 25, não o foro</small></span><span class="tag t-cn">Emenda</span></a>
+  <a class="q" href="#m4"><span class="n">04</span><span class="t"><span class="dot d-alto"></span>STJ: filho inválido com benefício previdenciário não precisa provar dependência para a pensão<small>Tema 1.341 · 9/12 · por maioria · acórdão a publicar</small></span><span class="tag t-stj">STJ</span></a>
+  <a class="q" href="#m5"><span class="n">05</span><span class="t"><span class="dot d-medio"></span>Perícia em casa ou no hospital ganha diretrizes<small>Portaria 1.678 · DOU 9/12 · não exige acamamento</small></span><span class="tag t-inss">MPS</span></a>
+  <a class="q" href="#radar"><span class="n">+</span><span class="t"><span class="dot d-medio"></span>No Radar: salário-maternidade (TRU4 e Tema 1.502), Temas 1.352 e 1.370, NTEP, TNU em 16/12<small>Itens de acompanhamento</small></span><span class="tag t-tnu">Radar</span></a>
+</div>
+
+<section id="movs">
+  <h2 class="sec">Movimentos verificados</h2>
+  <div class="chips" id="chips">
+    <button class="chip on" data-f="all">Todos</button><button class="chip" data-f="alto">Impacto alto</button><button class="chip" data-f="ec">EC 143</button><button class="chip" data-f="stj">STJ</button><button class="chip" data-f="inss">INSS e MPS</button><button class="chip" data-f="bpc">BPC</button>
+  </div>
+
+  <article class="card cn" id="m1" data-tags="all alto ec bpc">
+    <div class="ch"><div class="row"><span class="tag t-cn">EC 143/2026 · efeitos financeiros</span><span><span class="dot d-alto"></span>Impacto alto</span><span>Movimento 01</span></div><h3>Benefício passa a valer, para pagamento, a partir do requerimento; documento não analisado pelo INSS suspende o processo para reanálise em até 60 dias</h3></div>
+    <div class="fato">A EC 143, publicada em edição extra do DOU de 13/12 e em vigor na publicação, inclui no art. 195: “A concessão de benefícios assistenciais e previdenciários observará a data do requerimento administrativo para fins do início da percepção financeira” (§ 21). E, em juízo, documento ou fato determinante não submetido à análise administrativa “ensejará suspensão processual imediata para reanálise administrativa, em até 60 (sessenta) dias” (§ 24).</div>
+    <div class="acao"><b>↗ O que fazer na carteira</b>Protocole o requerimento sem demora e já instruído: junte no INSS tudo o que pretende usar em juízo. Nos processos em curso, não aceite como automática a aplicação dos novos parágrafos: a emenda não traz regra de transição para eles, e a OAB leva o tema ao STF.</div>
+    <div class="more"><p>A Agência Câmara resumiu a regra, ainda na tramitação: benefícios assistenciais e previdenciários não serão pagos por períodos anteriores ao pedido feito ao INSS.</p><p>Leitura do IEPREV sobre o texto da PEC, antes da promulgação: o § 21 supera na prática a limitação do Tema 1.124 do STJ, mas parece conflitar com regras da Lei 8.213 que têm termo inicial próprio, como as da pensão por morte (art. 74) e do auxílio-acidente (art. 86). A emenda não trata do ponto expressamente.</p><p>Na ação, a OAB pede que a regra preserve os termos iniciais próprios de cada benefício e a reafirmação da DER, e que se respeitem a coisa julgada e o direito adquirido, inclusive nas ações em curso.</p><p>Sobre a suspensão: o prazo de até 60 dias é o da reanálise, e o § 24 não diz o que acontece depois. O texto não ressalva tutela de urgência. A OAB pede ao STF que ela dependa de decisão fundamentada, não impeça a análise de pedidos urgentes e termine com a reanálise ou com os 60 dias, o que vier primeiro.</p></div>
+    <div class="cf"><span class="pill p-ok">✓ Em vigor — OAB contesta no STF</span><button class="btn" data-more>Entenda os detalhes ▾</button><span class="fonte"><a href="https://legis.senado.leg.br/norma/44620375/publicacao/44620505">Senado — texto da EC 143</a> · <a href="https://www.camara.leg.br/noticias/1328897-pec-do-ajuste-fiscal-cria-regras-mais-rigidas-para-acesso-ao-bpc-por-idosos-e-pessoas-com-deficiencia">Agência Câmara</a> · <a href="https://www.ieprev.com.br/noticias/ieprev-publica-nota-tecnica-sobre-os-impactos-da-pec-262026-no-processo-judicial-previdenciario">IEPREV · nota sobre a PEC</a> · <a href="https://arq.migalhas.com.br/arquivos/2026/12/a9616db3_30138e12-2eee-4fc2-b935-34b2826dd85c.pdf">OAB · petição inicial</a></span></div>
+  </article>
+
+  <article class="card cn" id="m2" data-tags="all alto ec">
+    <div class="ch"><div class="row"><span class="tag t-cn">EC 143/2026 · prova pericial</span><span><span class="dot d-alto"></span>Impacto alto</span><span>Movimento 02</span></div><h3>Perícia em juízo passa a seguir os instrumentos e quesitos da via administrativa; afastar o laudo do INSS exige fundamentação técnica</h3></div>
+    <div class="fato">Pelo § 22, perícias médicas ou biopsicossociais em juízo “adotarão os mesmos instrumentos, parâmetros técnicos e critérios de quesitação exigidos para a via administrativa em âmbito nacional, na forma da lei”. Pelo § 23, a decisão que afastar laudo ou parecer da administração deve ter fundamentação expressa e específica, com as razões técnicas ou científicas da divergência.</div>
+    <div class="acao warn"><b>⚠ O que fazer na carteira</b>Prepare quesitos e parecer de assistente técnico que mostrem, ponto a ponto, onde o laudo administrativo falha, e peça que a sentença enfrente esses pontos. O § 22 diz “na forma da lei”: antes de invocar ou impugnar o novo padrão, verifique o que já está regulamentado.</div>
+    <div class="more"><p>O § 23 não traz a expressão “na forma da lei” e se refere a laudo ou parecer “da administração pública”, o que vai além do INSS.</p><p>O IEPREV sustenta que o conjunto compromete a ampla instrução probatória; a OAB afirma que as regras podem restringir a atuação dos juízes e o direito de produzir prova. São críticas, não decisões.</p></div>
+    <div class="cf"><span class="pill p-wait">⚠ § 22 remete à lei — OAB contesta</span><button class="btn" data-more>Entenda os detalhes ▾</button><span class="fonte"><a href="https://legis.senado.leg.br/norma/44620375/publicacao/44620505">Senado — texto da EC 143</a> · <a href="https://www.ieprev.com.br/noticias/ieprev-publica-nota-tecnica-sobre-os-impactos-da-pec-262026-no-processo-judicial-previdenciario">IEPREV</a> · <a href="https://www.migalhas.com.br/quentes/470432/ajuste-fiscal-oab-questiona-no-stf-regras-de-precatorios-e-beneficios">Migalhas · ação da OAB</a></span></div>
+  </article>
+
+  <article class="card cn" id="m3" data-tags="all alto ec bpc">
+    <div class="ch"><div class="row"><span class="tag t-cn">EC 143/2026 · BPC, revisão e foro</span><span><span class="dot d-alto"></span>Impacto alto</span><span>Movimento 03</span></div><h3>BPC: dedução de renda só na forma da lei; revisão de benefícios vira programa permanente; Constituição deixa de citar o DF como foro</h3></div>
+    <div class="fato">O § 20 autoriza deduzir rendas e despesas específicas da renda do BPC “exclusivamente na forma da lei”. O novo art. 164-C manda a União manter programa permanente de aperfeiçoamento da gestão, com reconhecimento inicial de direitos, revisão periódica, reavaliação e qualificação cadastral contra fraudes e pagamentos indevidos. O § 25 diz que a expedição de RPVs e precatórios observa os §§ 20 a 24. E o art. 109, § 2º, não menciona mais o Distrito Federal.</div>
+    <div class="acao"><b>↗ O que fazer na carteira</b>Nos casos de BPC, confira se cada dedução pedida tem base em lei e reforce a prova da situação de vulnerabilidade. Oriente beneficiários a manter cadastro e documentos médicos atualizados para revisões. Antes de ajuizar no DF, confira se ainda há foro ali: a Constituição deixou de citá-lo, e o art. 51, parágrafo único, do CPC ainda o menciona nas ações contra a União (compatibilidade em aberto, leitura nossa).</div>
+    <div class="more"><p>Segundo a Agência Câmara, a intenção do § 20 é evitar que a Justiça use deduções não previstas em lei. O IEPREV sustenta que a regra confronta o Tema 27 da repercussão geral do STF.</p><p>Foro: o STF aplica o art. 109, § 2º, também às autarquias (Tema 374), o que tende a alcançar ações contra o INSS; é leitura nossa. Há ainda a regra própria do § 3º, e, em nota própria sobre competência, o IEPREV vê risco para a Súmula 689 do STF (ajuizamento nas varas da capital).</p><p>Sobre o § 25: a OAB pede ao STF a sua inconstitucionalidade e, em caráter subsidiário, que não se permita reexaminar o direito já reconhecido.</p><p>Precatórios federais ganharam incidente no CNJ e prazo de 30 dias para a União: veja o Brevis Semanal 022. A OAB também contesta a vinculação da revisão de benefícios a metas orçamentárias.</p></div>
+    <div class="cf"><span class="pill p-ok">✓ Em vigor — OAB contesta BPC e revisão; foro fora da ação</span><button class="btn" data-more>Entenda os detalhes ▾</button><span class="fonte"><a href="https://legis.senado.leg.br/norma/44620375/publicacao/44620505">Senado — texto da EC 143</a> · <a href="https://www.camara.leg.br/noticias/1328897-pec-do-ajuste-fiscal-cria-regras-mais-rigidas-para-acesso-ao-bpc-por-idosos-e-pessoas-com-deficiencia">Agência Câmara</a> · <a href="https://www.ieprev.com.br/noticias/ieprev-publica-nota-tecnica-sobre-os-impactos-da-pec-262026-no-processo-judicial-previdenciario">IEPREV · nota processual</a> · <a href="https://www.ieprev.com.br/noticias/ieprev-publica-nota-tecnica-sobre-os-impactos-da-pec-262026-na-competencia-territorial-das-acoes-previdenciarias">IEPREV · competência</a> · <a href="https://arq.migalhas.com.br/arquivos/2026/12/a9616db3_30138e12-2eee-4fc2-b935-34b2826dd85c.pdf">OAB · petição inicial</a> · <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm">CPC, art. 51</a></span></div>
+  </article>
+
+  <article class="card stj" id="m4" data-tags="all alto stj">
+    <div class="ch"><div class="row"><span class="tag t-stj">STJ · Tema 1.341</span><span><span class="dot d-alto"></span>Impacto alto</span><span>Movimento 04</span></div><h3>Pensão por morte: filho maior inválido ou com deficiência que já recebe benefício previdenciário não precisa provar dependência dos pais</h3></div>
+    <div class="fato">1ª Seção, 9/12 (REsps 2.168.454 e 2.168.455/SP). Por maioria, prevaleceu a divergência da ministra Maria Thereza de Assis Moura; ficaram vencidos o relator, Afrânio Vilela, e os ministros Herman Benjamin e Teodoro Silva Santos. A presunção do art. 16, § 4º, da Lei 8.213 foi tratada como absoluta. O STJ ainda não publicou o acórdão.</div>
+    <div class="acao"><b>↗ O que fazer na carteira</b>Separe indeferimentos e processos em que se exigiu prova de dependência de filho inválido ou com deficiência que já tem aposentadoria ou outro benefício previdenciário. Prove a invalidez ou deficiência e desde quando existe. Aguarde o acórdão para a redação final da tese e eventual modulação; com o § 21 da EC 143, não atrase o requerimento.</div>
+    <div class="more"><p>Redação noticiada pelo Migalhas: “É desnecessária a comprovação de dependência econômica da filha ou filho maior inválido ou portador de deficiência, que possua renda auferida da concessão de benefício previdenciário para a obtenção de benefício de pensão por morte do RGPS.” A tese oficial aguarda o acórdão.</p><p>Atenção ao alcance: pela Lei 8.213 (art. 16, I), a deficiência que dá a condição de dependente é a intelectual, mental ou grave.</p><p>Segundo a página do tema, a suspensão atingia recursos especiais e agravos em recurso especial, na segunda instância ou no STJ.</p></div>
+    <div class="cf"><span class="pill p-wait">⚠ Julgado — acórdão a publicar</span><button class="btn" data-more>Entenda os detalhes ▾</button><span class="fonte"><a href="https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&amp;tipo_pesquisa=T&amp;cod_tema_inicial=1341&amp;cod_tema_final=1341">STJ · Tema 1.341</a> · <a href="https://www.migalhas.com.br/quentes/470216/stj-dispensa-filho-invalido-de-provar-dependencia-para-pensao-por-morte">Migalhas</a></span></div>
+  </article>
+
+  <article class="card inss" id="m5" data-tags="all inss">
+    <div class="ch"><div class="row"><span class="tag t-inss">MPS · Portaria 1.678/2026</span><span><span class="dot d-medio"></span>Impacto médio</span><span>Movimento 05</span></div><h3>Perícia em casa ou no hospital: portaria fixa quando a Perícia Médica Federal vai ao segurado</h3></div>
+    <div class="fato">A Portaria DPMF/SRGPS/MPS 1.678, de 26/11, saiu no DOU de 9/12 e vale desde então. Há perícia externa quando o deslocamento, pela limitação funcional e pela acessibilidade, “imponha-lhe ônus desproporcional e indevido”. A análise não se restringe a acamamento ou internação.</div>
+    <div class="acao"><b>↗ O que fazer na carteira</b>Para clientes com dificuldade de locomoção, peça a perícia externa com documentos que mostrem a limitação e as condições do trajeto; em hospital, junte a comprovação da internação. Se negarem, exija a decisão fundamentada.</div>
+    <div class="more"><p>O pedido é do requerente ou do representante e passa por um perito médico federal. O art. 6º prevê ato complementar para procedimentos operacionais adicionais.</p><p>Segundo o MPS, no benefício por incapacidade o pedido nessa modalidade só será necessário na prorrogação, porque, na concessão inicial, atestados de até 90 dias podem ser aprovados só por análise documental.</p></div>
+    <div class="cf"><span class="pill p-ok">✓ Publicada e em vigor</span><button class="btn" data-more>Entenda os detalhes ▾</button><span class="fonte"><a href="https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&amp;pagina=155&amp;data=09/12/2026&amp;captchafield=firstAccess">DOU 9/12, p. 155</a> · <a href="https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/pericia-medica-podera-ser-realizada-em-casa-ou-no-hospital-para-segurados-que-tiverem-dificuldade-de-locomocao">Ministério da Previdência</a></span></div>
+  </article>
+
+</section>
+
+<section id="radar">
+  <h2 class="sec">Radar de tribunais</h2>
+  <div class="radar">
+    <div class="rd"><span class="tag t-tnu">TRU4</span><h4>Contribuir durante o salário-maternidade não presume trabalho</h4>A Turma Regional de Uniformização da 4ª Região, por unanimidade, decidiu que o recolhimento da contribuinte individual nesse período não basta para negar o benefício; é preciso prova de que ela continuou trabalhando. Julgado em 4/12, antes do período; uniformiza os Juizados Especiais Federais da 4ª Região. <a href="https://conjur.com.br/2026-dez-12/contribuicoes-feitas-apos-nascimento-do-filho-nao-obstam-salario-maternidade/">ConJur, 12/12</a> · <a href="https://www.lex.com.br/contribuicoes-feitas-apos-o-nascimento-do-filho-nao-impedem-recebimento-de-salario-maternidade/">Lex</a>.</div>
+    <div class="rd"><span class="tag t-stf">STF</span><h4>Uma única contribuição garante o salário-maternidade? (Tema 1.502)</h4>Repercussão geral reconhecida em 1/12 (RE 1.619.727), antes do período. Sem data de mérito; segundo o IEPREV, não havia ordem de suspensão até 3/12. <a href="https://www.ieprev.com.br/noticias/stf-vai-decidir-se-uma-unica-contribuicao-garante-o-salario-maternidade-tema-1502">IEPREV</a>.</div>
+    <div class="rd"><span class="tag t-stj">STJ</span><h4>Tema 1.352 já tem acórdão</h4>O acórdão sobre o período de graça de 24 meses foi publicado em 18/11, informação mais nova que a da edição 019, que o dava como pendente. <a href="https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&amp;tipo_pesquisa=T&amp;cod_tema_inicial=1352&amp;cod_tema_final=1352">STJ</a>.</div>
+    <div class="rd"><span class="tag t-stj">STJ</span><h4>Tema 1.370 segue sem acórdão</h4>Prazo decadencial de 10 anos (edição 021): a página do tema, atualizada em 4/12, ainda aguarda a publicação. <a href="https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&amp;tipo_pesquisa=T&amp;cod_tema_inicial=1370&amp;cod_tema_final=1370">STJ</a>.</div>
+    <div class="rd"><span class="tag t-tnu">TNU</span><h4>Última sessão do ano em 16/12</h4>Pautas publicadas em 2/12, com temas representativos de controvérsia. <a href="https://www.cjf.jus.br/cjf/2026/12/ultima-sessao-ordinaria-da-tnu-em-2026-acontece-no-dia-16-de-dezembro">CJF</a>.</div>
+    <div class="rd"><span class="tag t-inss">MPS</span><h4>NTEP: consulta prorrogada até 11/01/2027</h4>A consulta sobre a nova metodologia do nexo técnico epidemiológico ia até 11/12. <a href="https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mps-prorroga-consulta-publica-sobre-nova-metodologia-do-ntep">MPS</a>.</div>
+    <div class="rd"><span class="tag t-inss">MPS</span><h4>Atualização de dezembro: 1,004100</h4>A Portaria MPS 1.739 (DOU 14/12) fixa o índice para salários de contribuição e benefícios pagos em atraso. <a href="https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&amp;pagina=112&amp;data=14/12/2026&amp;captchafield=firstAccess">DOU 14/12, p. 112</a>.</div>
+    <div class="rd"><span class="tag t-leg">IBGE</span><h4>INPC de novembro: 0,41%</h4>Acumula 4,67% no ano e 4,89% em 12 meses. O salário mínimo e o reajuste de 2027 ainda dependem de atos próprios e, no caso dos benefícios, do INPC de dezembro. <a href="https://apisidra.ibge.gov.br/values/t/1736/n1/all/v/44,68,2292/p/202611">IBGE/SIDRA</a>.</div>
+    <div class="rd"><span class="tag t-inss">INSS</span><h4>Inteligência artificial no Meu INSS, em teste</h4>Desde 11/12, cerca de 70 mil usuários do programa beta podem tirar dúvidas pela assistente Helô. Segundo o INSS, a ferramenta só orienta: não analisa requerimentos nem interfere em decisões. <a href="https://www.gov.br/inss/pt-br/noticias/inss-inicia-teste-com-inteligencia-artificial-para-facilitar-uso-do-meu-inss">INSS</a>.</div>
+    <div class="rd"><span class="tag t-cn">Remissão</span><h4>Semanal 022</h4>Precatórios e foro na EC 143, transição da 6x1, projeto que tributa LCI e LCA e CBS de 10,5%. Veja o Brevis Semanal nº 022.</div>
+    <div class="rd full"><span class="tag t-cn">Curadoria</span><h4>O que deixamos de fora</h4>Portaria conjunta CNJ/CJF sobre competência delegada (seguimos sem localizar texto, número e publicação); decisão do TRF3 sobre BPC e autismo nível 1 (divulgada antes do período); sentença da Justiça Federal do Amazonas sobre contribuição facultativa em mês de auxílio-doença (primeiro grau, sem número confirmado); projetos ainda em comissão.</div>
+  </div>
+</section>
+
+<section id="acao">
+  <h2 class="sec">Painel de ação — tudo que você precisa fazer, por movimento</h2>
+  <div class="tabs" id="tabs">
+    <button class="tab on" data-p="p1">✅ Passo a passo</button><button class="tab" data-p="p2">👥 Clientes para mapear</button><button class="tab" data-p="p3">⚠ Cuidados</button><button class="tab" data-p="p4">📚 Fontes</button>
+  </div>
+  <div class="panel on" id="p1">
+    <div class="prog" id="prog">0 de 6 feitos</div>
+    <label class="chk"><input type="checkbox"><span>Revisar o fluxo de entrada: protocolar cedo, com toda a prova, e anotar a DER em cada caso.</span><a class="ref" href="#m1">Mov. 01 ↑</a></label>
+    <label class="chk"><input type="checkbox"><span>Listar ações em curso com documento novo ou pedido de atrasados anteriores à DER e preparar a manifestação sobre direito intertemporal.</span><a class="ref" href="#m1">Mov. 01 ↑</a></label>
+    <label class="chk"><input type="checkbox"><span>Atualizar modelos de quesitos e de impugnação a laudo.</span><a class="ref" href="#m2">Mov. 02 ↑</a></label>
+    <label class="chk"><input type="checkbox"><span>Rever petições de BPC (deduções com base legal) e avisar clientes sobre revisões.</span><a class="ref" href="#m3">Mov. 03 ↑</a></label>
+    <label class="chk"><input type="checkbox"><span>Separar pensões por morte negadas a filho inválido com benefício previdenciário próprio.</span><a class="ref" href="#m4">Mov. 04 ↑</a></label>
+    <label class="chk"><input type="checkbox"><span>Identificar clientes que podem pedir perícia externa.</span><a class="ref" href="#m5">Mov. 05 ↑</a></label>
+  </div>
+  <div class="panel" id="p2">
+    <div class="chk"><span><b>Quem tem requerimento por fazer ou refazer</b> — e ações com documento que o INSS não viu.</span><a class="ref" href="#m1">Mov. 01</a></div>
+    <div class="chk"><span><b>Benefícios por incapacidade, BPC e aposentadoria da pessoa com deficiência</b> — em que a prova é pericial.</span><a class="ref" href="#m2">Mov. 02</a></div>
+    <div class="chk"><span><b>Beneficiários de BPC e de benefícios sujeitos a revisão</b> — e autores que ajuizariam no DF.</span><a class="ref" href="#m3">Mov. 03</a></div>
+    <div class="chk"><span><b>Filhos maiores inválidos ou com deficiência</b> — que perderam pai ou mãe segurados e já recebem benefício previdenciário.</span><a class="ref" href="#m4">Mov. 04</a></div>
+    <div class="chk"><span><b>Requerentes com dificuldade de locomoção ou barreira de acessibilidade no trajeto</b> — e seus representantes.</span><a class="ref" href="#m5">Mov. 05</a></div>
+  </div>
+  <div class="panel" id="p3">
+    <div class="chk"><span><b>EC 143:</b> sem regra de transição para os §§ 20 a 25; a aplicação a ações em curso é controvertida; a OAB pede cautelar, sem decisão.</span><a class="ref" href="#m1">Mov. 01</a></div>
+    <div class="chk"><span><b>Perícia:</b> o § 22 remete à lei; não presuma que já há um novo roteiro pericial obrigatório.</span><a class="ref" href="#m2">Mov. 02</a></div>
+    <div class="chk"><span><b>Foro e BPC:</b> o alcance do fim do foro do DF para o INSS é leitura nossa; o IEPREV opinou sobre o texto da PEC, antes da promulgação.</span><a class="ref" href="#m3">Mov. 03</a></div>
+    <div class="chk"><span><b>Tema 1.341:</b> tese transcrita de fonte jornalística; acórdão a publicar.</span><a class="ref" href="#m4">Mov. 04</a></div>
+    <div class="chk"><span><b>Portaria 1.678:</b> procedimentos operacionais adicionais ainda dependem de ato complementar.</span><a class="ref" href="#m5">Mov. 05</a></div>
+  </div>
+  <div class="panel" id="p4">
+    <div class="src"><b>01</b><span><a href="https://legis.senado.leg.br/norma/44620375/publicacao/44620505">Senado — texto da EC 143</a> · <a href="https://www.camara.leg.br/noticias/1328897-pec-do-ajuste-fiscal-cria-regras-mais-rigidas-para-acesso-ao-bpc-por-idosos-e-pessoas-com-deficiencia">Agência Câmara</a> · <a href="https://www.ieprev.com.br/noticias/ieprev-publica-nota-tecnica-sobre-os-impactos-da-pec-262026-no-processo-judicial-previdenciario">IEPREV · nota sobre a PEC</a> · <a href="https://arq.migalhas.com.br/arquivos/2026/12/a9616db3_30138e12-2eee-4fc2-b935-34b2826dd85c.pdf">OAB · petição inicial</a></span></div>
+    <div class="src"><b>02</b><span><a href="https://legis.senado.leg.br/norma/44620375/publicacao/44620505">Senado — texto da EC 143</a> · <a href="https://www.ieprev.com.br/noticias/ieprev-publica-nota-tecnica-sobre-os-impactos-da-pec-262026-no-processo-judicial-previdenciario">IEPREV</a> · <a href="https://www.migalhas.com.br/quentes/470432/ajuste-fiscal-oab-questiona-no-stf-regras-de-precatorios-e-beneficios">Migalhas · ação da OAB</a></span></div>
+    <div class="src"><b>03</b><span><a href="https://legis.senado.leg.br/norma/44620375/publicacao/44620505">Senado — texto da EC 143</a> · <a href="https://www.camara.leg.br/noticias/1328897-pec-do-ajuste-fiscal-cria-regras-mais-rigidas-para-acesso-ao-bpc-por-idosos-e-pessoas-com-deficiencia">Agência Câmara</a> · <a href="https://www.ieprev.com.br/noticias/ieprev-publica-nota-tecnica-sobre-os-impactos-da-pec-262026-no-processo-judicial-previdenciario">IEPREV · nota processual</a> · <a href="https://www.ieprev.com.br/noticias/ieprev-publica-nota-tecnica-sobre-os-impactos-da-pec-262026-na-competencia-territorial-das-acoes-previdenciarias">IEPREV · competência</a> · <a href="https://arq.migalhas.com.br/arquivos/2026/12/a9616db3_30138e12-2eee-4fc2-b935-34b2826dd85c.pdf">OAB · petição inicial</a> · <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm">CPC, art. 51</a></span></div>
+    <div class="src"><b>04</b><span><a href="https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&amp;tipo_pesquisa=T&amp;cod_tema_inicial=1341&amp;cod_tema_final=1341">STJ · Tema 1.341</a> · <a href="https://www.migalhas.com.br/quentes/470216/stj-dispensa-filho-invalido-de-provar-dependencia-para-pensao-por-morte">Migalhas</a></span></div>
+    <div class="src"><b>05</b><span><a href="https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&amp;pagina=155&amp;data=09/12/2026&amp;captchafield=firstAccess">DOU 9/12, p. 155</a> · <a href="https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/pericia-medica-podera-ser-realizada-em-casa-ou-no-hospital-para-segurados-que-tiverem-dificuldade-de-locomocao">Ministério da Previdência</a></span></div>
+    <div class="src"><b>06</b><span>Radar: <a href="https://conjur.com.br/2026-dez-12/contribuicoes-feitas-apos-nascimento-do-filho-nao-obstam-salario-maternidade/">ConJur, 12/12</a> · <a href="https://www.lex.com.br/contribuicoes-feitas-apos-o-nascimento-do-filho-nao-impedem-recebimento-de-salario-maternidade/">Lex</a> · <a href="https://www.ieprev.com.br/noticias/stf-vai-decidir-se-uma-unica-contribuicao-garante-o-salario-maternidade-tema-1502">IEPREV</a> · <a href="https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&amp;tipo_pesquisa=T&amp;cod_tema_inicial=1352&amp;cod_tema_final=1352">STJ</a> · <a href="https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&amp;tipo_pesquisa=T&amp;cod_tema_inicial=1370&amp;cod_tema_final=1370">STJ</a> · <a href="https://www.cjf.jus.br/cjf/2026/12/ultima-sessao-ordinaria-da-tnu-em-2026-acontece-no-dia-16-de-dezembro">CJF</a> · <a href="https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mps-prorroga-consulta-publica-sobre-nova-metodologia-do-ntep">MPS</a> · <a href="https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&amp;pagina=112&amp;data=14/12/2026&amp;captchafield=firstAccess">DOU 14/12, p. 112</a> · <a href="https://apisidra.ibge.gov.br/values/t/1736/n1/all/v/44,68,2292/p/202611">IBGE/SIDRA</a> · <a href="https://www.gov.br/inss/pt-br/noticias/inss-inicia-teste-com-inteligencia-artificial-para-facilitar-uso-do-meu-inss">INSS</a></span></div>
+    <div class="src"><b>✓</b><span><b>Verificação:</b> em 14/12/2026, conferência própria nas fontes, revisor independente (Claude) com contexto limpo e auditoria externa no ChatGPT e no Gemini. Cada apontamento foi reconferido na fonte antes de qualquer correção; as ressalvas estão nos cartões.</span></div>
+  </div>
+</section>
+
+<section id="curio">
+  <div class="curio"><div class="k">💡 Curiosidade previdenciária</div>A EC 143 colocou regras de prova, de perícia e de suspensão de processo dentro do art. 195 da Constituição, o artigo que trata do financiamento da Seguridade Social. O IEPREV critica justamente essa escolha.</div>
+</section>
+
+<footer><b>Brevis Previdenciário</b>Edição nº 022 · 14 de dezembro de 2026 · Curadoria Jean Barbosa<br>Briefing informativo; não constitui opinião legal. Verifique as fontes antes de aplicar qualquer tese.</footer>
+</div>
+<script>
+document.querySelectorAll('[data-more]').forEach(function(b){b.addEventListener('click',function(){var c=b.closest('.card');c.classList.toggle('open');b.textContent=c.classList.contains('open')?'Recolher ▴':'Entenda os detalhes ▾'})});
+document.getElementById('chips').addEventListener('click',function(e){var f=e.target.getAttribute('data-f');if(!f)return;document.querySelectorAll('.chip').forEach(function(c){c.classList.toggle('on',c===e.target)});document.querySelectorAll('.card').forEach(function(c){c.classList.toggle('hide',c.getAttribute('data-tags').split(' ').indexOf(f)<0)})});
+document.getElementById('tabs').addEventListener('click',function(e){var p=e.target.getAttribute('data-p');if(!p)return;document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('on',t===e.target)});document.querySelectorAll('.panel').forEach(function(x){x.classList.toggle('on',x.id===p)})});
+var TOT=document.querySelectorAll('#p1 input').length;
+document.querySelectorAll('#p1 input').forEach(function(i){i.addEventListener('change',function(){i.closest('.chk').classList.toggle('done',i.checked);var n=document.querySelectorAll('#p1 input:checked').length;document.getElementById('prog').textContent=n+' de '+TOT+' feitos'})});
+</script>
+</body>
+</html>
